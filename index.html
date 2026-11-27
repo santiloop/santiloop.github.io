@@ -5,6 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio de Santiago Martínez</title>
 <meta name="description" content="Portfolio de Santiago Martínez, estudiante de Desarrollo de Software orientado al backend con C# y .NET, en Córdoba, Argentina.">
+<link rel="canonical" href="https://santiloop.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232340C9'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='29' font-weight='800' fill='%23fff' text-anchor='middle' letter-spacing='-1'%3ESM%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="https://santiloop.github.io/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Santiago Martínez · Portfolio">
+<meta property="og:url" content="https://santiloop.github.io/">
+<meta property="og:title" content="Santiago Martínez · Backend con C# y .NET">
+<meta property="og:description" content="Si tu empresa necesita organización, necesita un software. Estudiante de Desarrollo de Software en Córdoba: proyectos, CV y contacto.">
+<meta property="og:image" content="https://santiloop.github.io/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Santiago Martínez · Si tu empresa necesita organización, necesita un software">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F1F3F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E1117" media="(prefers-color-scheme: dark)">
 <script>(function(){var r=document.documentElement;r.classList.add('js');try{var th=localStorage.getItem('sm-theme');if(th==='dark'||th==='light')r.setAttribute('data-theme',th);}catch(e){}if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))r.classList.add('motion');setTimeout(function(){r.classList.add('is-loaded')},2500);})();</script>
@@ -156,6 +172,10 @@ img{max-width:100%}
 .pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
 .pill--dev{color:var(--dev)}
 .pill--soon{color:var(--accent)}
+.pill--plan{color:var(--muted)}
+.shot--phone a{display:block;aspect-ratio:9/13;overflow:hidden;background:var(--surface)}
+.shot--phone img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pill--plan::before{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}
 .pill--done{color:var(--ok)}
 .pill--done::before{width:11px;height:11px;border-radius:0;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M3.5%2013c2.3%201.5%204%203.4%205.3%205.8C12%2012.2%2015.8%207.2%2020.5%203.5%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%273.2%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M3.5%2013c2.3%201.5%204%203.4%205.3%205.8C12%2012.2%2015.8%207.2%2020.5%203.5%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%273.2%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27/%3E%3C/svg%3E") center/contain no-repeat}
 .order--done{border-color:color-mix(in srgb,var(--ok) 45%,var(--line))}
@@ -629,7 +649,7 @@ img{max-width:100%}
         <a class="btn btn--ghost" href="Santiago-Martinez-CV.pdf" target="_blank" rel="noopener" data-cv><span lang="es">Descargar CV</span><span lang="en">Download CV</span></a>
         <button class="btn btn--ghost" type="button" data-contact><span lang="es">Escribime</span><span lang="en">Get in touch</span></button>
       </div>
-      <p class="links" data-enter><a href="https://github.com/santiloop" target="_blank" rel="noopener" translate="no">GitHub</a><span aria-hidden="true">·</span><a href="https://www.linkedin.com/in/santiagomartinez-" target="_blank" rel="noopener" translate="no">LinkedIn</a></p>
+      <p class="links" data-enter><a href="https://github.com/santiloop" target="_blank" rel="noopener" translate="no">GitHub</a><span aria-hidden="true">·</span><a href="https://www.linkedin.com/in/santiagomartinez-" target="_blank" rel="noopener" translate="no">LinkedIn</a><span aria-hidden="true">·</span><a href="https://www.instagram.com/santiloop.dev/" target="_blank" rel="noopener" translate="no">Instagram</a></p>
     </div>
     <div class="hero-gl" id="hero-gl" aria-hidden="true"><svg class="gl-still" viewBox="0 0 120 96" aria-hidden="true"><path d="M42 24 18 48l24 24M67 14 53 82M78 24l24 24-24 24"/></svg></div>
   </section>
@@ -657,6 +677,7 @@ img{max-width:100%}
     </dl>
     <div class="order-links">
       <a class="more" href="#proyecto-barber" data-to="p-barber"><span lang="es">Ver más: capturas y videos</span><span lang="en">See more: screenshots and videos</span><span aria-hidden="true">→</span></a>
+      
       <a class="more more--gh" href="https://github.com/santiloop/SantiagoM.ProyectoBarber" target="_blank" rel="noopener"><span translate="no">GitHub</span><span class="sr-only"> (<span lang="es">Ver el código en GitHub</span><span lang="en">View the code on GitHub</span>)</span><span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -679,6 +700,7 @@ img{max-width:100%}
     </dl>
     <div class="order-links">
       <a class="more" href="#proyecto-taller" data-to="p-taller"><span lang="es">Ver más</span><span lang="en">See more</span><span aria-hidden="true">→</span></a>
+      <a class="more more--gh" href="#probar" data-to="try"><span lang="es">Probar el asistente</span><span lang="en">Try the assistant</span><span aria-hidden="true">→</span></a>
       
     </div>
   </div>
@@ -700,7 +722,8 @@ img{max-width:100%}
       <div><dt><span lang="es">Tecnologías principales</span><span lang="en">Main technologies</span></dt><dd><ul class="tags"><li class="main">C#</li><li class="main">.NET 10</li><li>Blazor</li><li>Entity Framework Core</li><li>SQLite</li><li class="more-tags">+3</li></ul></dd></div>
     </dl>
     <div class="order-links">
-      <a class="more" href="#proyecto-rutina" data-to="p-rutina"><span lang="es">Ver más</span><span lang="en">See more</span><span aria-hidden="true">→</span></a>
+      <a class="more" href="#proyecto-rutina" data-to="p-rutina"><span lang="es">Ver más: capturas y videos</span><span lang="en">See more: screenshots and videos</span><span aria-hidden="true">→</span></a>
+      
       
     </div>
   </div>
@@ -723,6 +746,7 @@ img{max-width:100%}
     </dl>
     <div class="order-links">
       <a class="more" href="#proyecto-udx" data-to="p-udx"><span lang="es">Ver más</span><span lang="en">See more</span><span aria-hidden="true">→</span></a>
+      
       <a class="more more--gh" href="https://github.com/ivanlopez0k/udx-2026" target="_blank" rel="noopener"><span translate="no">GitHub</span><span class="sr-only"> (<span lang="es">Repositorio del equipo en GitHub</span><span lang="en">Team repository on GitHub</span>)</span><span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -741,7 +765,7 @@ img{max-width:100%}
     <div class="bio">
       <p class="kicker"><span><span lang="es">Estudiante de Desarrollo de Software · Backend con C# y .NET · Córdoba, Argentina</span><span lang="en">Software development student · Backend with C# and .NET · Córdoba, Argentina</span></span></p>
       <h1><span lang="es">Sobre mí</span><span lang="en">About me</span></h1>
-      <p lang="es">Soy estudiante de segundo año de la Tecnicatura en Desarrollo de Software en el Instituto Técnico Superior Córdoba.</p><p lang="en">I’m a second-year student of the Software Development degree (Tecnicatura) at Instituto Técnico Superior Córdoba.</p>
+      <p lang="es">Estoy terminando el segundo año de la Tecnicatura en Desarrollo de Software en el Instituto Técnico Superior Córdoba.</p><p lang="en">I’m finishing the second year of the Software Development degree (Tecnicatura) at Instituto Técnico Superior Córdoba.</p>
       <p lang="es">Me especializo en desarrollo backend con C# y .NET. Me interesa diseñar APIs, modelar bases de datos y desarrollar sistemas que resuelvan necesidades concretas.</p><p lang="en">I specialise in backend development with C# and .NET. I’m interested in designing APIs, modelling databases and building systems that solve concrete needs.</p>
       <p lang="es">Desde 2022 trabajo en un emprendimiento familiar, donde adquirí experiencia en atención al cliente, logística y gestión operativa. También participo como Scrum Master en un proyecto académico colaborativo.</p><p lang="en">Since 2022 I’ve worked in a family business, where I gained experience in customer service, logistics and operations. I’m also the Scrum Master of a collaborative academic project.</p>
       <p lang="es">Actualmente busco mi primera oportunidad profesional en desarrollo de software.</p><p lang="en">I’m currently looking for my first professional opportunity in software development.</p>
@@ -750,7 +774,7 @@ img{max-width:100%}
   </section>
 
   <section class="wrap statement" aria-label="Lo que me gusta hacer">
-    <p lang="es">Me gusta programar cosas que alguien usa de verdad: el mecánico que deja de contestar siempre el mismo mensaje, el barbero que sabe quién atiende cada turno, el alumno que entiende su rutina.</p><p lang="en">I like building things people actually use: the mechanic who stops answering the same message over and over, the barber who knows who takes each booking, the gym member who understands their plan.</p>
+    <p lang="es">Me gusta programar cosas pensadas para que alguien las use de verdad: el barbero que necesita saber quién atiende cada turno, el alumno que quiere entender su rutina, el mecánico que no quiere contestar siempre el mismo mensaje.</p><p lang="en">I like building things meant to be used for real: the barber who needs to know who takes each booking, the gym member who wants to understand their plan, the mechanic who is tired of answering the same message.</p>
   </section>
   <div class="wrap about-grid">
     <div class="cols cols--exp">
@@ -770,7 +794,7 @@ img{max-width:100%}
       </section>
       <section class="block">
         <h2><span lang="es">Experiencia académica</span><span lang="en">Academic experience</span></h2>
-        <ul class="tl"><li><span class="yr">2026</span><b>Scrum Master · UDX</b><span class="where"><span lang="es">Proyecto académico colaborativo · ITS Córdoba</span><span lang="en">Collaborative academic project · ITS Córdoba</span></span><p><span lang="es">Desde el Sprint 4 organizo las reuniones, el tablero y los reportes de avance de un equipo de 4. En el código: endpoints de ubicación y búsqueda de docentes.</span><span lang="en">Since Sprint 4 I run the meetings, the board and the progress reports for a team of 4. In the code: teacher location and search endpoints.</span></p></li></ul>
+        <ul class="tl"><li><span class="yr">2026</span><b>Scrum Master · UDX</b><span class="where"><span lang="es">Práctica Profesionalizante · ITS Córdoba</span><span lang="en">Professional Practice course · ITS Córdoba</span></span><p><span lang="es">Desde el Sprint 4 organizo las reuniones, el tablero y los reportes de avance de un equipo de 4. En el código: endpoints de ubicación y búsqueda de docentes.</span><span lang="en">Since Sprint 4 I run the meetings, the board and the progress reports for a team of 4. In the code: teacher location and search endpoints.</span></p></li></ul>
       </section>
     </div>
     <section class="block block--dev">
@@ -821,7 +845,7 @@ img{max-width:100%}
     <p class="lede" lang="es">Un sistema web terminado para una barbería, con dos lados: los clientes piden turno desde el celular y el local maneja la agenda, los barberos, los horarios y los números del mes.</p><p class="lede" lang="en">A finished web system for a barbershop, with two sides: customers book from their phone, and the shop runs the agenda, the barbers, the hours and the monthly numbers.</p>
   </section>
   <div class="wrap detail-grid">
-    <div class="detail-main"><section class="gallery-sec"><h2><span lang="es">Capturas y videos</span><span lang="en">Screenshots and videos</span></h2><div class="gallery"><figure class="shot shot--video"><video poster="barber-turno-cliente.jpg" data-poster-alt="media/barber-turno-cliente.jpg" controls playsinline preload="none" aria-label="El cliente se registra con su teléfono y pide un turno: solo ve los horarios libres, el sistema le sugiere barbero y el turno queda en “Mis próximos turnos”."><source src="barber-turno-cliente.mp4" type="video/mp4"><source src="media/barber-turno-cliente.mp4" type="video/mp4"></video><figcaption><span lang="es">El cliente se registra con su teléfono y pide un turno: solo ve los horarios libres, el sistema le sugiere barbero y el turno queda en “Mis próximos turnos”.</span><span lang="en">A customer signs up with their phone number and books: only free slots are shown, a barber is suggested and the booking appears under “My upcoming bookings”.</span></figcaption></figure><figure class="shot shot--video"><video poster="barber-turno-agenda.jpg" data-poster-alt="media/barber-turno-agenda.jpg" controls playsinline preload="none" aria-label="Desde la agenda, el local le da un turno a un cliente nuevo y lo ve con su estado y sus acciones."><source src="barber-turno-agenda.mp4" type="video/mp4"><source src="media/barber-turno-agenda.mp4" type="video/mp4"></video><figcaption><span lang="es">Desde la agenda, el local le da un turno a un cliente nuevo y lo ve con su estado y sus acciones.</span><span lang="en">From the agenda, the shop books a new customer and sees the booking with its status and actions.</span></figcaption></figure><figure class="shot shot--video"><video poster="barber-configuracion.jpg" data-poster-alt="media/barber-configuracion.jpg" controls playsinline preload="none" aria-label="El dueño carga un servicio, un barbero nuevo y sus franjas horarias (video acelerado al doble)."><source src="barber-configuracion.mp4" type="video/mp4"><source src="media/barber-configuracion.mp4" type="video/mp4"></video><figcaption><span lang="es">El dueño carga un servicio, un barbero nuevo y sus franjas horarias (video acelerado al doble).</span><span lang="en">The owner adds a service, a new barber and their working hours (video at 2× speed).</span></figcaption></figure><figure class="shot"><a href="barber-avisos.webp" target="_blank" rel="noopener"><img src="barber-avisos.webp" data-alt="media/barber-avisos.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Avisos: el dueño se entera de cada turno nuevo y de cada cambio de horario." loading="lazy"></a><figcaption><span lang="es">Avisos: el dueño se entera de cada turno nuevo y de cada cambio de horario.</span><span lang="en">Notifications: the owner sees every new booking and every change to the hours.</span></figcaption></figure><figure class="shot"><a href="barber-reporte.webp" target="_blank" rel="noopener"><img src="barber-reporte.webp" data-alt="media/barber-reporte.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Reporte mensual: turnos, ausentismo y recaudación por semana y por barbero, con descarga en PDF." loading="lazy"></a><figcaption><span lang="es">Reporte mensual: turnos, ausentismo y recaudación por semana y por barbero, con descarga en PDF.</span><span lang="en">Monthly report: bookings, no-shows and revenue by week and by barber, with PDF download.</span></figcaption></figure><figure class="shot"><a href="barber-pedir-turno.webp" target="_blank" rel="noopener"><img src="barber-pedir-turno.webp" data-alt="media/barber-pedir-turno.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Portal del cliente: pedir turno y ver los próximos." loading="lazy"></a><figcaption><span lang="es">Portal del cliente: pedir turno y ver los próximos.</span><span lang="en">Customer portal: book and see upcoming bookings.</span></figcaption></figure><figure class="shot"><a href="barber-dias-no-laborables.webp" target="_blank" rel="noopener"><img src="barber-dias-no-laborables.webp" data-alt="media/barber-dias-no-laborables.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Días no laborables: feriados o vacaciones en los que no se dan turnos." loading="lazy"></a><figcaption><span lang="es">Días no laborables: feriados o vacaciones en los que no se dan turnos.</span><span lang="en">Closed days: holidays or vacations when no bookings are taken.</span></figcaption></figure></div></section><section><h2><span lang="es">El problema</span><span lang="en">The problem</span></h2><p lang="es">Ordenar los turnos de una barbería: qué barbero atiende, en qué horario y qué días no se trabaja.</p><p lang="en">Keeping a barbershop’s bookings in order: which barber, at what time, and which days are closed.</p></section><section><h2><span lang="es">Qué hace</span><span lang="en">What it does</span></h2><p class="sol" lang="es">Un sistema web con dos lados: los clientes piden turno desde el celular y el local maneja la agenda, los barberos, los horarios y un reporte mensual.</p><p class="sol" lang="en">A web system with two sides: customers book from their phone, and the shop runs the agenda, the barbers, the hours and a monthly report.</p><ul class="checks"><li><span lang="es">Portal para clientes: se registran con su teléfono y piden turno viendo solo los horarios libres.</span><span lang="en">Customer portal: people sign up with their phone number and book, seeing only the free slots.</span></li><li><span lang="es">Agenda del local con el estado de cada turno: confirmar, iniciar atención, reprogramar o cancelar.</span><span lang="en">The shop’s agenda shows each booking’s status: confirm, start, reschedule or cancel.</span></li><li><span lang="es">Horarios por barbero y días no laborables: no se dan turnos fuera de horario y el sistema sugiere barbero.</span><span lang="en">Hours per barber and closed days: no bookings outside them, and the system suggests a barber.</span></li><li><span lang="es">Avisos para el dueño y un reporte mensual de ausentismo y recaudación, descargable en PDF.</span><span lang="en">Notifications for the owner and a monthly report on no-shows and revenue, downloadable as PDF.</span></li><li><span lang="es">Cada cliente puede pedir hasta 2 turnos por mes; reprogramar o cancelar no cuenta.</span><span lang="en">Each customer can book up to 2 appointments a month; rescheduling or cancelling does not count.</span></li><li><span lang="es">El dueño carga los servicios con duración y precio, los barberos y sus franjas horarias.</span><span lang="en">The owner sets up services with duration and price, the barbers and their time slots.</span></li><li><span lang="es">Usuarios con login, roles y cambio de contraseña.</span><span lang="en">Users with login, roles and password change.</span></li></ul></section><section><h2><span lang="es">Cómo está hecho</span><span lang="en">How it is built</span></h2><ul class="how"><li><span lang="es">Antes de programar documenté los casos de uso.</span><span lang="en">Before writing code, I documented the use cases.</span></li><li><span lang="es">Solución en capas sobre .NET 10: base de datos (entidades y DbContext), repositorio, servicios, proyecto compartido, la API y el cliente.</span><span lang="en">Layered solution on .NET 10: database (entities and DbContext), repository, services, a shared project, the API and the client.</span></li><li><span lang="es">Pantallas en Blazor WebAssembly y una API en ASP.NET Core con 12 controladores.</span><span lang="en">Screens in Blazor WebAssembly and an ASP.NET Core API with 12 controllers.</span></li><li><span lang="es">Entity Framework Core con SQL Server para los datos.</span><span lang="en">Entity Framework Core with SQL Server for the data.</span></li><li><span lang="es">Login con JWT y permisos por rol: por ejemplo, solo el dueño puede dar de alta o modificar barberos.</span><span lang="en">JWT login and role-based permissions: for example, only the owner can add or edit barbers.</span></li><li><span lang="es">Las reglas del negocio se validan en la API: horarios por barbero y días no laborables.</span><span lang="en">Business rules are checked in the API: each barber’s hours and closed days.</span></li><li><span lang="es">Endpoints documentados con Swagger, con botón para probarlos con el token del login.</span><span lang="en">Endpoints documented with Swagger, with a button to try them with the login token.</span></li></ul></section><section><h2><span lang="es">Mi parte</span><span lang="en">My role</span></h2><p lang="es">De punta a punta: casos de uso, modelo de datos, API y pantallas.</p><p lang="en">End to end: use cases, data model, API and screens.</p></section><section class="pup-sec"><h2><span lang="es">La idea, en títeres de sombra</span><span lang="en">The idea, in shadow puppets</span></h2><figure class="pup" data-story="barber">
+    <div class="detail-main"><section class="gallery-sec"><h2><span lang="es">Capturas y videos</span><span lang="en">Screenshots and videos</span></h2><div class="gallery"><figure class="shot shot--video"><video poster="barber-turno-cliente.jpg" data-poster-alt="media/barber-turno-cliente.jpg" controls playsinline preload="none" aria-label="El cliente se registra con su teléfono y pide un turno: solo ve los horarios libres, el sistema le sugiere barbero y el turno queda en “Mis próximos turnos”."><source src="barber-turno-cliente.mp4" type="video/mp4"><source src="media/barber-turno-cliente.mp4" type="video/mp4"></video><figcaption><span lang="es">El cliente se registra con su teléfono y pide un turno: solo ve los horarios libres, el sistema le sugiere barbero y el turno queda en “Mis próximos turnos”.</span><span lang="en">A customer signs up with their phone number and books: only free slots are shown, a barber is suggested and the booking appears under “My upcoming bookings”.</span></figcaption></figure><figure class="shot shot--video"><video poster="barber-turno-agenda.jpg" data-poster-alt="media/barber-turno-agenda.jpg" controls playsinline preload="none" aria-label="Desde la agenda, el local le da un turno a un cliente nuevo y lo ve con su estado y sus acciones."><source src="barber-turno-agenda.mp4" type="video/mp4"><source src="media/barber-turno-agenda.mp4" type="video/mp4"></video><figcaption><span lang="es">Desde la agenda, el local le da un turno a un cliente nuevo y lo ve con su estado y sus acciones.</span><span lang="en">From the agenda, the shop books a new customer and sees the booking with its status and actions.</span></figcaption></figure><figure class="shot shot--video"><video poster="barber-configuracion.jpg" data-poster-alt="media/barber-configuracion.jpg" controls playsinline preload="none" aria-label="El dueño carga un servicio, un barbero nuevo y sus franjas horarias (video acelerado al doble)."><source src="barber-configuracion.mp4" type="video/mp4"><source src="media/barber-configuracion.mp4" type="video/mp4"></video><figcaption><span lang="es">El dueño carga un servicio, un barbero nuevo y sus franjas horarias (video acelerado al doble).</span><span lang="en">The owner adds a service, a new barber and their working hours (video at 2× speed).</span></figcaption></figure><figure class="shot"><a href="barber-avisos.webp" target="_blank" rel="noopener"><img src="barber-avisos.webp" data-alt="media/barber-avisos.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Avisos: el dueño se entera de cada turno nuevo y de cada cambio de horario." loading="lazy"></a><figcaption><span lang="es">Avisos: el dueño se entera de cada turno nuevo y de cada cambio de horario.</span><span lang="en">Notifications: the owner sees every new booking and every change to the hours.</span></figcaption></figure><figure class="shot"><a href="barber-reporte.webp" target="_blank" rel="noopener"><img src="barber-reporte.webp" data-alt="media/barber-reporte.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Reporte mensual: turnos, ausentismo y recaudación por semana y por barbero, con descarga en PDF." loading="lazy"></a><figcaption><span lang="es">Reporte mensual: turnos, ausentismo y recaudación por semana y por barbero, con descarga en PDF.</span><span lang="en">Monthly report: bookings, no-shows and revenue by week and by barber, with PDF download.</span></figcaption></figure><figure class="shot"><a href="barber-pedir-turno.webp" target="_blank" rel="noopener"><img src="barber-pedir-turno.webp" data-alt="media/barber-pedir-turno.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Portal del cliente: pedir turno y ver los próximos." loading="lazy"></a><figcaption><span lang="es">Portal del cliente: pedir turno y ver los próximos.</span><span lang="en">Customer portal: book and see upcoming bookings.</span></figcaption></figure><figure class="shot"><a href="barber-dias-no-laborables.webp" target="_blank" rel="noopener"><img src="barber-dias-no-laborables.webp" data-alt="media/barber-dias-no-laborables.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Días no laborables: feriados o vacaciones en los que no se dan turnos." loading="lazy"></a><figcaption><span lang="es">Días no laborables: feriados o vacaciones en los que no se dan turnos.</span><span lang="en">Closed days: holidays or vacations when no bookings are taken.</span></figcaption></figure></div></section><section><h2><span lang="es">El problema</span><span lang="en">The problem</span></h2><p lang="es">Ordenar los turnos de una barbería: qué barbero atiende, en qué horario y qué días no se trabaja.</p><p lang="en">Keeping a barbershop’s bookings in order: which barber, at what time, and which days are closed.</p></section><section><h2><span lang="es">Qué hace</span><span lang="en">What it does</span></h2><p class="sol" lang="es">Un sistema web con dos lados: los clientes piden turno desde el celular y el local maneja la agenda, los barberos, los horarios y un reporte mensual.</p><p class="sol" lang="en">A web system with two sides: customers book from their phone, and the shop runs the agenda, the barbers, the hours and a monthly report.</p><ul class="checks"><li><span lang="es">Portal para clientes: se registran con su teléfono y piden turno viendo solo los horarios libres.</span><span lang="en">Customer portal: people sign up with their phone number and book, seeing only the free slots.</span></li><li><span lang="es">Agenda del local con el estado de cada turno: confirmar, iniciar atención, reprogramar o cancelar.</span><span lang="en">The shop’s agenda shows each booking’s status: confirm, start, reschedule or cancel.</span></li><li><span lang="es">Horarios por barbero y días no laborables: no se dan turnos fuera de horario y el sistema sugiere barbero.</span><span lang="en">Hours per barber and closed days: no bookings outside them, and the system suggests a barber.</span></li><li><span lang="es">Avisos para el dueño y un reporte mensual de ausentismo y recaudación, descargable en PDF.</span><span lang="en">Notifications for the owner and a monthly report on no-shows and revenue, downloadable as PDF.</span></li><li><span lang="es">Cada cliente puede pedir hasta 2 turnos por mes; reprogramar o cancelar no cuenta.</span><span lang="en">Each customer can book up to 2 appointments a month; rescheduling or cancelling does not count.</span></li><li><span lang="es">El dueño carga los servicios con duración y precio, los barberos y sus franjas horarias.</span><span lang="en">The owner sets up services with duration and price, the barbers and their time slots.</span></li><li><span lang="es">Usuarios con login, roles y cambio de contraseña.</span><span lang="en">Users with login, roles and password change.</span></li></ul></section><section><h2><span lang="es">Cómo está hecho</span><span lang="en">How it is built</span></h2><ul class="how"><li><span lang="es">Antes de programar documenté los casos de uso.</span><span lang="en">Before writing code, I documented the use cases.</span></li><li><span lang="es">Solución en capas sobre .NET 10: base de datos (entidades y DbContext), repositorio, servicios, proyecto compartido, la API y el cliente.</span><span lang="en">Layered solution on .NET 10: database (entities and DbContext), repository, services, a shared project, the API and the client.</span></li><li><span lang="es">Pantallas en Blazor WebAssembly y una API en ASP.NET Core con 12 controladores.</span><span lang="en">Screens in Blazor WebAssembly and an ASP.NET Core API with 12 controllers.</span></li><li><span lang="es">Entity Framework Core con SQL Server para los datos.</span><span lang="en">Entity Framework Core with SQL Server for the data.</span></li><li><span lang="es">Login con JWT y permisos por rol: por ejemplo, solo el dueño puede dar de alta o modificar barberos.</span><span lang="en">JWT login and role-based permissions: for example, only the owner can add or edit barbers.</span></li><li><span lang="es">Las reglas del negocio se validan en la API: horarios por barbero y días no laborables.</span><span lang="en">Business rules are checked in the API: each barber’s hours and closed days.</span></li><li><span lang="es">Endpoints documentados con Swagger, con botón para probarlos con el token del login.</span><span lang="en">Endpoints documented with Swagger, with a button to try them with the login token.</span></li></ul></section><section><h2><span lang="es">Mi parte</span><span lang="en">My role</span></h2><p lang="es">De punta a punta: casos de uso, modelo de datos, API y pantallas.</p><p lang="en">End to end: use cases, data model, API and screens.</p></section><section class="pup-sec"><h2><span lang="es">Explicación</span><span lang="en">Explanation</span></h2><figure class="pup" data-story="barber">
   <div class="pup-stage" tabindex="0" role="group" aria-roledescription="carrusel" aria-describedby="help-barber">
     <canvas class="pup-canvas" aria-hidden="true"></canvas>
     <div class="pup-hint" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-.8a6 6 0 0 1-4.6-2.2L4 15.6a1.5 1.5 0 0 1 2.3-1.9L9 16V11"/></svg><span><span lang="es">Deslizá</span><span lang="en">Swipe</span></span><span class="pup-arrow">←</span></div>
@@ -838,6 +862,7 @@ img{max-width:100%}
         <div><dt><span lang="es">Tipo</span><span lang="en">Type</span></dt><dd><span lang="es">Proyecto personal</span><span lang="en">Personal project</span></dd></div>
         <div><dt><span lang="es">Año</span><span lang="en">Year</span></dt><dd>2026</dd></div>
         <div><dt><span lang="es">Tecnologías</span><span lang="en">Tech</span></dt><dd><ul class="tags"><li class="main">C#</li><li class="main">.NET 10</li><li>Blazor WebAssembly</li><li>ASP.NET Core Web API</li><li>Entity Framework Core</li><li>SQL Server</li><li>JWT</li><li>Swagger</li></ul></dd></div>
+        
         <div><dt><span lang="es">Código</span><span lang="en">Code</span></dt><dd><a class="more more--gh more--tight" href="https://github.com/santiloop/SantiagoM.ProyectoBarber" target="_blank" rel="noopener"><span translate="no">GitHub</span><span class="sr-only"> (<span lang="es">Ver el código en GitHub</span><span lang="en">View the code on GitHub</span>)</span><span aria-hidden="true">↗</span></a></dd></div>
         <div><dt><span lang="es">Nota</span><span lang="en">Note</span></dt><dd class='note-dd'><span lang="es">Terminado. No tiene una demo pública: el código está en GitHub y las capturas y videos muestran el sistema funcionando.</span><span lang="en">Completed. There is no public demo: the code is on GitHub, and the screenshots and videos show the system working.</span></dd></div>
       </dl>
@@ -856,7 +881,7 @@ img{max-width:100%}
     <p class="lede" lang="es">Un asistente para el WhatsApp de un taller mecánico. La idea: que conteste solo cuando un cliente pregunta si su auto está listo y que arme los pedidos de turno con los datos del auto, para que el mecánico solo tenga que aceptar o rechazar.</p><p class="lede" lang="en">An assistant for a repair shop’s WhatsApp. The idea: it answers on its own when a customer asks whether their car is ready, and it puts together appointment requests with the car’s details, so the mechanic only has to accept or decline.</p>
   </section>
   <div class="wrap detail-grid">
-    <div class="detail-main"><section class="pup-sec"><h2><span lang="es">La idea, en títeres de sombra</span><span lang="en">The idea, in shadow puppets</span></h2><figure class="pup" data-story="taller">
+    <div class="detail-main"><section class="pup-sec"><h2><span lang="es">Explicación</span><span lang="en">Explanation</span></h2><figure class="pup" data-story="taller">
   <div class="pup-stage" tabindex="0" role="group" aria-roledescription="carrusel" aria-describedby="help-taller">
     <canvas class="pup-canvas" aria-hidden="true"></canvas>
     <div class="pup-hint" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-.8a6 6 0 0 1-4.6-2.2L4 15.6a1.5 1.5 0 0 1 2.3-1.9L9 16V11"/></svg><span><span lang="es">Deslizá</span><span lang="en">Swipe</span></span><span class="pup-arrow">←</span></div>
@@ -893,7 +918,7 @@ img{max-width:100%}
   </div>
   <details class="vtranscript"><summary><span lang="es">Leer la conversación</span><span lang="en">Read the conversation</span></summary><h4><span lang="es">Antes</span><span lang="en">Before</span></h4><ul><li><b><span lang="es">Cliente</span><span lang="en">Customer</span>:</b> <span lang="es">Hola, mi auto no anda</span><span lang="en">Hi, my car isn’t working</span></li><li><b><span lang="es">Mecánico</span><span lang="en">Mechanic</span>:</b> <span lang="es">Hola, ¿qué tiene?</span><span lang="en">Hi, what’s wrong with it?</span></li><li><b><span lang="es">Cliente</span><span lang="en">Customer</span>:</b> <span lang="es">No sé, simplemente le sale aceite y una lucecita en el auto</span><span lang="en">No idea, it’s just leaking oil and there’s a little light on</span></li><li><b><span lang="es">Mecánico</span><span lang="en">Mechanic</span>:</b> <span lang="es">Okey, puede ser que se haya roto la manguera. Traelo y lo miro.</span><span lang="en">OK, maybe a hose broke. Bring it in and I’ll take a look.</span></li></ul><h4><span lang="es">Con el asistente: pedir turno</span><span lang="en">With the assistant: booking</span></h4><ul><li><b><span lang="es">Cliente</span><span lang="en">Customer</span>:</b> <span lang="es">Hola, mi auto no anda</span><span lang="en">Hi, my car isn’t working</span></li><li><b><span lang="es">Asistente</span><span lang="en">Assistant</span>:</b> <span lang="es">¡Hola! Soy una respuesta automática. Compartime el problema que tenga tu auto y qué modelo es.</span><span lang="en">Hi! This is an automated reply. Tell me what’s wrong with your car and what model it is.</span></li><li><b><span lang="es">Cliente</span><span lang="en">Customer</span>:</b> <span lang="es">Es un Corolla 2007 y pierde aceite</span><span lang="en">It’s a 2007 Corolla and it’s leaking oil</span></li><li><b><span lang="es">Asistente</span><span lang="en">Assistant</span>:</b> <span lang="es">¡Gracias! En breve el taller te confirma el turno.</span><span lang="en">Thanks! The shop will confirm your appointment shortly.</span></li><li><b><span lang="es">Al mecánico</span><span lang="en">To the mechanic</span>:</b> <span lang="es">Nueva solicitud: Toyota Corolla 2007, pierde aceite, posible causa manguera o junta, turno sugerido martes 17 a las 9:00. ¿Aceptás? (El mecánico toca Aceptar.)</span><span lang="en">New request: 2007 Toyota Corolla, leaking oil, possible cause hose or gasket, suggested slot Tuesday 17th at 9:00. Accept? (The mechanic taps Accept.)</span></li><li><b><span lang="es">Asistente</span><span lang="en">Assistant</span>:</b> <span lang="es">¡Listo! Te esperamos el martes 17 a las 9:00.</span><span lang="en">All set! See you on Tuesday the 17th at 9:00 am.</span></li></ul><h4><span lang="es">Con el asistente: ¿ya está el auto?</span><span lang="en">With the assistant: is my car ready?</span></h4><ul><li><b><span lang="es">Mecánico</span><span lang="en">Mechanic</span>:</b> <span lang="es">Marca el Corolla con un tilde de “Listo”.</span><span lang="en">Ticks the Corolla as “Ready”.</span></li><li><b><span lang="es">Cliente</span><span lang="en">Customer</span>:</b> <span lang="es">Hola, ¿ya está el auto?</span><span lang="en">Hi, is my car ready?</span></li><li><b><span lang="es">Asistente</span><span lang="en">Assistant</span>:</b> <span lang="es">¡Hola! Sí, tu Corolla ya está listo ✓ Podés pasar a buscarlo de 8 a 18 h.</span><span lang="en">Hi! Yes, your Corolla is ready ✓ You can pick it up between 8 am and 6 pm.</span></li></ul></details>
 </div>
-<p class="illus-note"><span lang="es">Animación ilustrativa del funcionamiento previsto. No es una grabación del asistente real: la demo interactiva todavía está en desarrollo.</span><span lang="en">Illustrative animation of the planned behaviour. It is not a recording of the real assistant: the interactive demo is still in progress.</span></p></section><section><h2><span lang="es">Cómo va a funcionar</span><span lang="en">How it will work</span></h2><ol class="how"><li><span lang="es">El cliente escribe por WhatsApp, como siempre.</span><span lang="en">The customer writes on WhatsApp, as usual.</span></li><li><span lang="es">El asistente detecta si es una consulta por el estado del auto, un pedido de turno o algo que no le corresponde.</span><span lang="en">The assistant works out whether it is a question about the car, an appointment request or something it should not handle.</span></li><li><span lang="es">Si es un turno, pide lo que falta (modelo y problema) y revisa la agenda del taller.</span><span lang="en">For an appointment, it asks for whatever is missing (model and problem) and checks the shop’s schedule.</span></li><li><span lang="es">Le manda al mecánico la solicitud resumida, con una posible causa y un día sugerido.</span><span lang="en">It sends the mechanic a summary of the request, with a possible cause and a suggested day.</span></li><li><span lang="es">El mecánico acepta o rechaza, y recién ahí el asistente le contesta al cliente.</span><span lang="en">The mechanic accepts or declines, and only then does the assistant reply to the customer.</span></li><li><span lang="es">Lo que no entiende, se lo pasa al mecánico.</span><span lang="en">Anything it does not understand goes to the mechanic.</span></li></ol></section><section><h2><span lang="es">Mi parte</span><span lang="en">My role</span></h2><p lang="es">Idea, diseño de la conversación y desarrollo.</p><p lang="en">Idea, conversation design and development.</p></section><section><h2>Demo</h2><p class="soon soon--demo"><span lang="es">Demo interactiva en desarrollo. Cuando esté lista, se va a poder probar desde acá.</span><span lang="en">Interactive demo in progress. Once it is ready, you will be able to try it from here.</span></p></section></div>
+<div class="try-cta"><a class="btn" href="#probar" data-to="try"><span lang="es">Quiero probarlo</span><span lang="en">Let me try it</span><span aria-hidden="true">→</span></a><p class="note" lang="es">Escribile como si fueras un cliente del taller.</p><p class="note" lang="en">Write to it as if you were one of the shop’s customers.</p></div></section><section><h2><span lang="es">Cómo va a funcionar</span><span lang="en">How it will work</span></h2><ol class="how"><li><span lang="es">El cliente escribe por WhatsApp, como siempre.</span><span lang="en">The customer writes on WhatsApp, as usual.</span></li><li><span lang="es">El asistente detecta si es una consulta por el estado del auto, un pedido de turno o algo que no le corresponde.</span><span lang="en">The assistant works out whether it is a question about the car, an appointment request or something it should not handle.</span></li><li><span lang="es">Si es un turno, pide lo que falta (modelo y problema) y revisa la agenda del taller.</span><span lang="en">For an appointment, it asks for whatever is missing (model and problem) and checks the shop’s schedule.</span></li><li><span lang="es">Le manda al mecánico la solicitud resumida, con una posible causa y un día sugerido.</span><span lang="en">It sends the mechanic a summary of the request, with a possible cause and a suggested day.</span></li><li><span lang="es">El mecánico acepta o rechaza, y recién ahí el asistente le contesta al cliente.</span><span lang="en">The mechanic accepts or declines, and only then does the assistant reply to the customer.</span></li><li><span lang="es">Lo que no entiende, se lo pasa al mecánico.</span><span lang="en">Anything it does not understand goes to the mechanic.</span></li></ol></section><section><h2><span lang="es">Mi parte</span><span lang="en">My role</span></h2><p lang="es">Idea, diseño de la conversación y desarrollo.</p><p lang="en">Idea, conversation design and development.</p></section></div>
     <aside class="detail-card">
       <dl>
         <div><dt><span lang="es">Estado</span><span lang="en">Status</span></dt><dd><span class="pill pill--dev"><span lang="es">En desarrollo</span><span lang="en">In progress</span></span></dd></div>
@@ -901,7 +926,8 @@ img{max-width:100%}
         <div><dt><span lang="es">Año</span><span lang="en">Year</span></dt><dd>2026</dd></div>
         <div><dt><span lang="es">Enfoque</span><span lang="en">Focus</span></dt><dd><ul class="tags"><li>WhatsApp</li><li><span lang="es">Agente conversacional</span><span lang="en">Conversational agent</span></li><li><span lang="es">Agenda de turnos</span><span lang="en">Scheduling</span></li><li><span lang="es">Automatización</span><span lang="en">Automation</span></li></ul></dd></div>
         
-        <div><dt><span lang="es">Nota</span><span lang="en">Note</span></dt><dd class='note-dd'><span lang="es">Proyecto personal en desarrollo: todavía no está terminado y la demo interactiva tampoco. La animación de esta página ilustra el funcionamiento previsto; no es una grabación del asistente real.</span><span lang="en">Personal project in progress: it is not finished yet, and neither is the interactive demo. The animation on this page illustrates the planned behaviour; it is not a recording of the real assistant.</span></dd></div>
+        
+        <div><dt><span lang="es">Nota</span><span lang="en">Note</span></dt><dd class='note-dd'><span lang="es">En pleno desarrollo, todavía no está terminado.</span><span lang="en">Actively in development, not finished yet.</span></dd></div>
       </dl>
     </aside>
   </div>
@@ -918,7 +944,7 @@ img{max-width:100%}
     <p class="lede" lang="es">Una app web para gimnasios, pensada para el celular. El profe arma un plan y le manda un link al alumno, que ve su rutina tocando los músculos de una figura del cuerpo, carga lo que entrenó y sigue su progreso.</p><p class="lede" lang="en">A mobile-first web app for gyms. The trainer builds a plan and sends the member a link; the member sees their routine by tapping the muscles on a body diagram, logs each workout and follows their progress.</p>
   </section>
   <div class="wrap detail-grid">
-    <div class="detail-main"><section class="pup-sec"><h2><span lang="es">La idea, en títeres de sombra</span><span lang="en">The idea, in shadow puppets</span></h2><figure class="pup" data-story="gym">
+    <div class="detail-main"><section class="gallery-sec"><h2><span lang="es">Capturas y videos</span><span lang="en">Screenshots and videos</span></h2><div class="gallery"><figure class="shot shot--video"><video poster="rutina-gimnasio.jpg" data-poster-alt="media/rutina-gimnasio.jpg" controls playsinline preload="none" aria-label="El lado del gimnasio: recepción da de alta a un alumno con solo un apodo y el profe sugerido, llegan los avisos y el dueño ve los ingresos estimados y quién dejó de ir."><source src="rutina-gimnasio.mp4" type="video/mp4"><source src="media/rutina-gimnasio.mp4" type="video/mp4"></video><figcaption><span lang="es">El lado del gimnasio: recepción da de alta a un alumno con solo un apodo y el profe sugerido, llegan los avisos y el dueño ve los ingresos estimados y quién dejó de ir.</span><span lang="en">The gym side: reception signs up a member with just a nickname and the suggested trainer, notifications come in, and the owner sees estimated income and who stopped coming.</span></figcaption></figure><figure class="shot shot--video"><video poster="rutina-armado-plan.jpg" data-poster-alt="media/rutina-armado-plan.jpg" controls playsinline preload="none" aria-label="El profe arma el plan del alumno, ajusta series y repeticiones y lo guarda para mandarle el link."><source src="rutina-armado-plan.mp4" type="video/mp4"><source src="media/rutina-armado-plan.mp4" type="video/mp4"></video><figcaption><span lang="es">El profe arma el plan del alumno, ajusta series y repeticiones y lo guarda para mandarle el link.</span><span lang="en">The trainer builds the member’s plan, adjusts sets and reps and saves it to send the link.</span></figcaption></figure><figure class="shot shot--video"><video poster="rutina-alumno.jpg" data-poster-alt="media/rutina-alumno.jpg" controls playsinline preload="none" aria-label="El alumno abre su link en el celular: toca un músculo para ver sus ejercicios, carga las series (también dictándolas por voz) y sigue su progreso en la planilla."><source src="rutina-alumno.mp4" type="video/mp4"><source src="media/rutina-alumno.mp4" type="video/mp4"></video><figcaption><span lang="es">El alumno abre su link en el celular: toca un músculo para ver sus ejercicios, carga las series (también dictándolas por voz) y sigue su progreso en la planilla.</span><span lang="en">The member opens their link on the phone: taps a muscle to see their exercises, logs each set (by voice, too) and follows their progress in the sheet.</span></figcaption></figure><figure class="shot shot--phone"><a href="rutina-alumno-cargar.webp" target="_blank" rel="noopener"><img src="rutina-alumno-cargar.webp" data-alt="media/rutina-alumno-cargar.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Carga de una sesión: muestra el objetivo de cada ejercicio y sugiere el peso de la última vez." loading="lazy"></a><figcaption><span lang="es">Carga de una sesión: muestra el objetivo de cada ejercicio y sugiere el peso de la última vez.</span><span lang="en">Logging a session: it shows each exercise’s target and suggests last time’s weight.</span></figcaption></figure><figure class="shot shot--phone"><a href="rutina-alumno-cuerpo.webp" target="_blank" rel="noopener"><img src="rutina-alumno-cuerpo.webp" data-alt="media/rutina-alumno-cuerpo.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="La figura del cuerpo, en modo oscuro: tocás un músculo y aparecen los ejercicios de tu plan." loading="lazy"></a><figcaption><span lang="es">La figura del cuerpo, en modo oscuro: tocás un músculo y aparecen los ejercicios de tu plan.</span><span lang="en">The body diagram in dark mode: tap a muscle and the exercises in your plan appear.</span></figcaption></figure><figure class="shot"><a href="rutina-panel-dueno.webp" target="_blank" rel="noopener"><img src="rutina-panel-dueno.webp" data-alt="media/rutina-panel-dueno.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Panel del dueño: ingresos mensuales estimados, precio vigente y cuántos días sin entrenar marcan que alguien «dejó de ir»." loading="lazy"></a><figcaption><span lang="es">Panel del dueño: ingresos mensuales estimados, precio vigente y cuántos días sin entrenar marcan que alguien «dejó de ir».</span><span lang="en">Owner’s panel: estimated monthly income, current price and how many days without training mark someone as “stopped coming”.</span></figcaption></figure><figure class="shot"><a href="rutina-editar-plan.webp" target="_blank" rel="noopener"><img src="rutina-editar-plan.webp" data-alt="media/rutina-editar-plan.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Editar un plan sin perder el historial: lo que el alumno ya cargó se conserva." loading="lazy"></a><figcaption><span lang="es">Editar un plan sin perder el historial: lo que el alumno ya cargó se conserva.</span><span lang="en">Editing a plan without losing history: whatever the member already logged is kept.</span></figcaption></figure><figure class="shot"><a href="rutina-recepcion.webp" target="_blank" rel="noopener"><img src="rutina-recepcion.webp" data-alt="media/rutina-recepcion.webp" onerror="this.onerror=null;this.src=this.dataset.alt;this.parentNode.href=this.dataset.alt" alt="Recepción: alta con nombre o apodo, sin datos personales, y aviso de quién dejó de ir." loading="lazy"></a><figcaption><span lang="es">Recepción: alta con nombre o apodo, sin datos personales, y aviso de quién dejó de ir.</span><span lang="en">Reception: sign-up with a name or nickname, no personal data, and a flag for who stopped coming.</span></figcaption></figure></div></section><section><h2><span lang="es">El problema</span><span lang="en">The problem</span></h2><p lang="es">En muchos gimnasios la rutina queda en un papel o en un chat. El alumno no siempre sabe cómo hacer cada ejercicio y no ve cómo progresa.</p><p lang="en">In many gyms the workout plan lives on paper or in a chat. Members don’t always know how to do each exercise, and they can’t see their progress.</p></section><section><h2><span lang="es">Qué hace hasta ahora</span><span lang="en">What it does so far</span></h2><p class="sol" lang="es">Una app web para el celular: el profe arma un plan y se lo manda por link; el alumno ve cómo hacer cada ejercicio y anota pesos y repeticiones para seguir su progreso.</p><p class="sol" lang="en">A mobile web app: the trainer builds a plan and sends it as a link; the member sees how to do each exercise and logs weights and reps to follow their progress.</p><ul class="checks"><li><span lang="es">El profe arma un plan y le manda un link al alumno, sin registro ni contraseña; el link se puede desactivar.</span><span lang="en">The trainer builds a plan and sends the member a link, with no sign-up or password; the link can be disabled.</span></li><li><span lang="es">El alumno toca un músculo en una figura del cuerpo y ve los ejercicios de su plan.</span><span lang="en">The member taps a muscle on a body diagram and sees the exercises in their plan.</span></li><li><span lang="es">Carga peso y repeticiones de cada serie, también dictándolas por voz, y sigue su progreso en una planilla.</span><span lang="en">They log weight and reps for every set, by voice too, and follow their progress in a sheet.</span></li><li><span lang="es">Panel del gimnasio con roles (dueño, profe y recepción): altas, planes, avisos, ingresos estimados y quién dejó de ir.</span><span lang="en">Gym panel with roles (owner, trainer and reception): sign-ups, plans, notifications, estimated income and who stopped coming.</span></li><li><span lang="es">Datos mínimos: solo nombre o apodo, sin mail, teléfono ni datos de salud.</span><span lang="en">Minimal data: just a name or nickname, no email, phone number or health data.</span></li></ul></section><section><h2><span lang="es">Cómo está pensada</span><span lang="en">How it is designed</span></h2><ul class="how"><li><span lang="es">Blazor Web App con interactividad en el servidor, en .NET 10.</span><span lang="en">Blazor Web App with server-side interactivity, on .NET 10.</span></li><li><span lang="es">SQLite con Entity Framework Core: la base se crea y se carga sola al arrancar.</span><span lang="en">SQLite with Entity Framework Core: the database creates and seeds itself on start-up.</span></li><li><span lang="es">Cada plan se abre con un link de código largo y aleatorio, que el profe puede desactivar.</span><span lang="en">Each plan opens from a link with a long random code, which the trainer can disable.</span></li><li><span lang="es">Panel del profe con login (ASP.NET Core Identity) y sin registro público.</span><span lang="en">Trainer panel with login (ASP.NET Core Identity) and no public sign-up.</span></li><li><span lang="es">Límite de intentos por IP y solo los datos mínimos: alias, plan, pesos y repeticiones.</span><span lang="en">Rate limiting per IP and only the minimum data: alias, plan, weights and reps.</span></li><li><span lang="es">Pruebas con xUnit e instalable en el celular como PWA.</span><span lang="en">Tests with xUnit, and installable on a phone as a PWA.</span></li></ul></section><section><h2><span lang="es">Mi parte</span><span lang="en">My role</span></h2><p lang="es">Proyecto personal, de punta a punta.</p><p lang="en">Personal project, end to end.</p></section><section><h2>Demo</h2><p class="soon soon--demo"><span lang="es">La demo todavía no está abierta al público. Cuando esté lista, se va a poder probar desde acá.</span><span lang="en">The demo is not open to the public yet. Once it is ready, you will be able to try it from here.</span></p></section><section class="pup-sec"><h2><span lang="es">Explicación</span><span lang="en">Explanation</span></h2><figure class="pup" data-story="gym">
   <div class="pup-stage" tabindex="0" role="group" aria-roledescription="carrusel" aria-describedby="help-gym">
     <canvas class="pup-canvas" aria-hidden="true"></canvas>
     <div class="pup-hint" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-.8a6 6 0 0 1-4.6-2.2L4 15.6a1.5 1.5 0 0 1 2.3-1.9L9 16V11"/></svg><span><span lang="es">Deslizá</span><span lang="en">Swipe</span></span><span class="pup-arrow">←</span></div>
@@ -928,7 +954,7 @@ img{max-width:100%}
   <p class="sr-only" id="help-gym"><span lang="es">Animación de títeres de sombra: un alumno entrena semana a semana y su físico mejora mientras el gráfico de progreso sube.</span><span lang="en">Shadow-puppet animation: a gym member trains week after week and their body improves while the progress chart goes up.</span> <span lang="es">Deslizá de derecha a izquierda, tocá la imagen o usá las flechas para avanzar.</span><span lang="en">Swipe right to left, tap the picture or use the arrow keys to move on.</span></p>
   <p class="sr-only" aria-live="polite" data-live></p>
   <ol class="dsteps pup-steps"><li><button type="button" data-go="0"><span lang="es">Semana 1</span><span lang="en">Week 1</span></button></li><li><button type="button" data-go="1"><span lang="es">Semana 6</span><span lang="en">Week 6</span></button></li><li><button type="button" data-go="2"><span lang="es">Semana 12</span><span lang="en">Week 12</span></button></li><li><button type="button" data-go="3"><span lang="es">Semana 16</span><span lang="en">Week 16</span></button></li></ol>
-</figure></section><section><h2><span lang="es">El problema</span><span lang="en">The problem</span></h2><p lang="es">En muchos gimnasios la rutina queda en un papel o en un chat. El alumno no siempre sabe cómo hacer cada ejercicio y no ve cómo progresa.</p><p lang="en">In many gyms the workout plan lives on paper or in a chat. Members don’t always know how to do each exercise, and they can’t see their progress.</p></section><section><h2><span lang="es">Solución propuesta</span><span lang="en">Proposed solution</span></h2><p class="sol" lang="es">Una app web para el celular: el profe arma un plan y se lo manda por link; el alumno ve cómo hacer cada ejercicio y anota pesos y repeticiones para seguir su progreso.</p><p class="sol" lang="en">A mobile web app: the trainer builds a plan and sends it as a link; the member sees how to do each exercise and logs weights and reps to follow their progress.</p><ul class="checks checks--plan"><li><span lang="es">El profe arma un plan y le manda un link al alumno, sin registro ni contraseña.</span><span lang="en">The trainer builds a plan and sends the member a link, with no sign-up or password.</span></li><li><span lang="es">El alumno toca un músculo en una figura del cuerpo y ve los ejercicios de su plan, con fotos, pasos y errores comunes.</span><span lang="en">The member taps a muscle on a body diagram and sees the exercises in their plan, with photos, steps and common mistakes.</span></li><li><span lang="es">Carga peso y repeticiones de cada serie y sigue su progreso en una planilla.</span><span lang="en">They log weight and reps for every set and follow their progress in a sheet.</span></li><li><span lang="es">El profe tiene un panel con login para crear planes y desactivar links.</span><span lang="en">Trainers get a login-protected panel to create plans and disable links.</span></li></ul></section><section><h2><span lang="es">Cómo está pensada</span><span lang="en">How it is designed</span></h2><ul class="how"><li><span lang="es">Blazor Web App con interactividad en el servidor, en .NET 10.</span><span lang="en">Blazor Web App with server-side interactivity, on .NET 10.</span></li><li><span lang="es">SQLite con Entity Framework Core: la base se crea y se carga sola al arrancar.</span><span lang="en">SQLite with Entity Framework Core: the database creates and seeds itself on start-up.</span></li><li><span lang="es">Cada plan se abre con un link de código largo y aleatorio, que el profe puede desactivar.</span><span lang="en">Each plan opens from a link with a long random code, which the trainer can disable.</span></li><li><span lang="es">Panel del profe con login (ASP.NET Core Identity) y sin registro público.</span><span lang="en">Trainer panel with login (ASP.NET Core Identity) and no public sign-up.</span></li><li><span lang="es">Límite de intentos por IP y solo los datos mínimos: alias, plan, pesos y repeticiones.</span><span lang="en">Rate limiting per IP and only the minimum data: alias, plan, weights and reps.</span></li><li><span lang="es">Pruebas con xUnit e instalable en el celular como PWA.</span><span lang="en">Tests with xUnit, and installable on a phone as a PWA.</span></li></ul></section><section><h2><span lang="es">Mi parte</span><span lang="en">My role</span></h2><p lang="es">Proyecto personal, de punta a punta.</p><p lang="en">Personal project, end to end.</p></section><section><h2>Demo</h2><p class="soon soon--demo"><span lang="es">Demo interactiva en desarrollo. Cuando esté lista, se va a poder probar desde acá.</span><span lang="en">Interactive demo in progress. Once it is ready, you will be able to try it from here.</span></p></section></div>
+</figure></section></div>
     <aside class="detail-card">
       <dl>
         <div><dt><span lang="es">Estado</span><span lang="en">Status</span></dt><dd><span class="pill pill--dev"><span lang="es">En desarrollo</span><span lang="en">In progress</span></span></dd></div>
@@ -936,7 +962,8 @@ img{max-width:100%}
         <div><dt><span lang="es">Año</span><span lang="en">Year</span></dt><dd>2026</dd></div>
         <div><dt><span lang="es">Tecnologías</span><span lang="en">Tech</span></dt><dd><ul class="tags"><li class="main">C#</li><li class="main">.NET 10</li><li>Blazor</li><li>Entity Framework Core</li><li>SQLite</li><li>ASP.NET Core Identity</li><li>xUnit</li><li>PWA</li></ul></dd></div>
         
-        <div><dt><span lang="es">Nota</span><span lang="en">Note</span></dt><dd class='note-dd'><span lang="es">Proyecto personal en desarrollo. La demo interactiva todavía no está terminada.</span><span lang="en">Personal project in progress. The interactive demo is not finished yet.</span></dd></div>
+        
+        <div><dt><span lang="es">Nota</span><span lang="en">Note</span></dt><dd class='note-dd'><span lang="es">En pleno desarrollo, todavía no está terminado.</span><span lang="en">Actively in development, not finished yet.</span></dd></div>
       </dl>
     </aside>
   </div>
@@ -950,10 +977,10 @@ img{max-width:100%}
     <a class="back" href="#proyectos" data-to="projects"><span aria-hidden="true">←</span> <span lang="es">Volver a proyectos</span><span lang="en">Back to projects</span></a>
     <p class="kicker"><span>04/04 · <span lang="es">Proyecto académico colaborativo</span><span lang="en">Collaborative academic project</span> · 2026</span></p>
     <h1><span lang="es">UDX: plataforma de clases particulares</span><span lang="en">UDX: private tutoring platform</span></h1>
-    <p class="lede" lang="es">Una plataforma para que las familias encuentren profes particulares por materia y por zona, vean sus perfiles y reseñas y les pidan una clase. La estamos desarrollando entre cuatro estudiantes de la tecnicatura.</p><p class="lede" lang="en">A platform where families find private tutors by subject and area, see their profiles and reviews, and request a class. Four of us from the software development course are building it.</p>
+    <p class="lede" lang="es">Una plataforma para que las familias encuentren profes particulares por materia y por zona, vean sus perfiles y reseñas y les pidan una clase. La estamos desarrollando entre cuatro estudiantes de la tecnicatura, como proyecto de la Práctica Profesionalizante.</p><p class="lede" lang="en">A platform where families find private tutors by subject and area, see their profiles and reviews, and request a class. Four of us from the software development course are building it as our Professional Practice project.</p>
   </section>
   <div class="wrap detail-grid">
-    <div class="detail-main"><section class="pup-sec"><h2><span lang="es">La idea, en títeres de sombra</span><span lang="en">The idea, in shadow puppets</span></h2><figure class="pup" data-story="udx">
+    <div class="detail-main"><section class="pup-sec"><h2><span lang="es">Explicación</span><span lang="en">Explanation</span></h2><figure class="pup" data-story="udx">
   <div class="pup-stage" tabindex="0" role="group" aria-roledescription="carrusel" aria-describedby="help-udx">
     <canvas class="pup-canvas" aria-hidden="true"></canvas>
     <div class="pup-hint" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-.8a6 6 0 0 1-4.6-2.2L4 15.6a1.5 1.5 0 0 1 2.3-1.9L9 16V11"/></svg><span><span lang="es">Deslizá</span><span lang="en">Swipe</span></span><span class="pup-arrow">←</span></div>
@@ -970,8 +997,9 @@ img{max-width:100%}
         <div><dt><span lang="es">Tipo</span><span lang="en">Type</span></dt><dd><span lang="es">Proyecto académico colaborativo</span><span lang="en">Collaborative academic project</span></dd></div>
         <div><dt><span lang="es">Año</span><span lang="en">Year</span></dt><dd>2026</dd></div>
         <div><dt><span lang="es">Tecnologías</span><span lang="en">Tech</span></dt><dd><ul class="tags"><li class="main">C#</li><li>ASP.NET Core</li><li>Blazor</li><li>Entity Framework Core</li><li>SQL Server</li><li>JWT</li><li>GitHub</li><li>Scrum</li></ul></dd></div>
+        <div><dt><span lang="es">Materia</span><span lang="en">Course</span></dt><dd><span lang="es">Práctica Profesionalizante · ITS Córdoba</span><span lang="en">Professional Practice · ITS Córdoba</span></dd></div>
         <div><dt><span lang="es">Código</span><span lang="en">Code</span></dt><dd><a class="more more--gh more--tight" href="https://github.com/ivanlopez0k/udx-2026" target="_blank" rel="noopener"><span translate="no">GitHub</span><span class="sr-only"> (<span lang="es">Repositorio del equipo en GitHub</span><span lang="en">Team repository on GitHub</span>)</span><span aria-hidden="true">↗</span></a></dd></div>
-        <div><dt><span lang="es">Nota</span><span lang="en">Note</span></dt><dd class='note-dd'><span lang="es">Proyecto académico colaborativo en curso. Todavía no está terminado.</span><span lang="en">Collaborative academic project in progress. It is not finished yet.</span></dd></div>
+        <div><dt><span lang="es">Nota</span><span lang="en">Note</span></dt><dd class='note-dd'><span lang="es">En pleno desarrollo, todavía no está terminado.</span><span lang="en">Actively in development, not finished yet.</span></dd></div>
       </dl>
     </aside>
   </div>
@@ -979,6 +1007,38 @@ img{max-width:100%}
     <a href="#proyecto-rutina" data-to="p-rutina"><small><span lang="es">Anterior</span><span lang="en">Previous</span></small><span>← Rutina</span></a>
     <a href="#proyecto-barber" data-to="p-barber" class="next"><small><span lang="es">Siguiente</span><span lang="en">Next</span></small><span>Proyecto Barber →</span></a>
   </nav>
+</main>
+
+<main data-view="try" id="main-try" hidden>
+  <section class="wrap try">
+    <a class="back" href="#proyecto-taller" data-to="p-taller"><span aria-hidden="true">←</span> <span lang="es">Volver al proyecto</span><span lang="en">Back to the project</span></a>
+    <div class="try-head">
+      <p class="kicker"><span><span lang="es">Asistente de WhatsApp para talleres</span><span lang="en">WhatsApp assistant for repair shops</span></span></p>
+      <h1><span lang="es">Probá el asistente</span><span lang="en">Try the assistant</span></h1>
+      <p lang="es">Escribí como si fueras un cliente del taller. Del otro lado sos el mecánico: marcá autos como listos y aceptá o rechazá turnos. Si escribís algo que no tiene que ver con el taller, el asistente se lo pasa al mecánico.</p><p lang="en">Write as if you were one of the shop’s customers. On the other side you’re the mechanic: mark cars as ready and accept or decline bookings. If you write something unrelated to the shop, the assistant passes it to the mechanic.</p>
+    </div>
+    <div class="try-tabs" role="tablist" aria-label="Vista">
+      <button type="button" role="tab" data-pane="client" aria-selected="true"><span lang="es">Chat del cliente</span><span lang="en">Customer chat</span></button>
+      <button type="button" role="tab" data-pane="mech" aria-selected="false"><span lang="es">Panel del mecánico</span><span lang="en">Mechanic’s panel</span><span class="badge" id="tbadge" hidden></span></button>
+    </div>
+    <div class="try-grid" data-tab="client">
+      <section class="tphone" aria-label="Chat">
+        <div class="phone-head"><span class="avatar" aria-hidden="true">T</span><div><b><span lang="es">Taller mecánico</span><span lang="en">Car repair shop</span></b><small><span lang="es">Asistente automático · en línea</span><span lang="en">Automated assistant · online</span></small></div></div>
+        <div class="chat" id="tchat" role="log" aria-live="polite"></div>
+        <div class="chips" id="tchips" aria-label="Sugerencias"></div>
+        <form class="tform" id="tform" autocomplete="off">
+          <label class="sr-only" for="tinput"><span lang="es">Mensaje</span><span lang="en">Message</span></label>
+          <input id="tinput" name="mensaje" type="text" autocomplete="off" enterkeyhint="send" maxlength="280" placeholder="Escribí tu mensaje…">
+          <button class="send" type="submit" aria-label="Enviar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg></button>
+        </form>
+      </section>
+      <section class="tpanel" aria-label="Panel del mecánico">
+        <div class="panel-head"><span><span lang="es">Panel del mecánico</span><span lang="en">Mechanic’s panel</span></span><button class="link-btn" id="treset" type="button"><span lang="es">Reiniciar</span><span lang="en">Reset</span></button></div>
+        <div class="tp-body" id="tpanel"></div>
+      </section>
+    </div>
+    <p class="try-note"><span lang="es">Es una simulación: el asistente corre en tu navegador con reglas que escribí para entender mensajes de clientes. No se envía nada a ningún lado.</span><span lang="en">This is a simulation: the assistant runs in your browser with rules I wrote to understand customer messages. Nothing is sent anywhere.</span></p>
+  </section>
 </main>
 
 <footer class="contact" id="contacto">
@@ -994,6 +1054,7 @@ img{max-width:100%}
       </div>
       <div class="c-row"><div><span class="lbl">LinkedIn</span><a class="val" href="https://www.linkedin.com/in/santiagomartinez-" target="_blank" rel="noopener">linkedin.com/in/santiagomartinez-</a></div></div>
       <div class="c-row"><div><span class="lbl">GitHub</span><a class="val" href="https://github.com/santiloop" target="_blank" rel="noopener">github.com/santiloop</a></div></div>
+      <div class="c-row"><div><span class="lbl">Instagram</span><a class="val" href="https://www.instagram.com/santiloop.dev/" target="_blank" rel="noopener">@santiloop.dev</a></div></div>
       <div class="c-row" data-cv><div><span class="lbl">CV</span><a class="val" href="Santiago-Martinez-CV.pdf" target="_blank" rel="noopener">Santiago-Martinez-CV.pdf</a></div></div>
     </div>
     <p class="foot">© 2026 Santiago Martínez · Córdoba, Argentina</p>
@@ -1013,6 +1074,7 @@ img{max-width:100%}
       </div>
       <div class="c-row"><div><span class="lbl">LinkedIn</span><a class="val" href="https://www.linkedin.com/in/santiagomartinez-" target="_blank" rel="noopener">linkedin.com/in/santiagomartinez-</a></div></div>
       <div class="c-row"><div><span class="lbl">GitHub</span><a class="val" href="https://github.com/santiloop" target="_blank" rel="noopener">github.com/santiloop</a></div></div>
+      <div class="c-row"><div><span class="lbl">Instagram</span><a class="val" href="https://www.instagram.com/santiloop.dev/" target="_blank" rel="noopener">@santiloop.dev</a></div></div>
       <div class="c-row" data-cv><div><span class="lbl">CV</span><a class="val" href="Santiago-Martinez-CV.pdf" target="_blank" rel="noopener">Santiago-Martinez-CV.pdf</a></div></div>
     </div>
   </div>
@@ -1021,6 +1083,322 @@ img{max-width:100%}
 <div class="cursor" id="cursor" hidden aria-hidden="true"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous"></script>
 <script>
+/* Rule-based assistant for the repair-shop demo. No DOM here: pure logic, testable in Node. */
+var BotEngine = (function () {
+  'use strict';
+
+  function norm(s) {
+    return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+      .replace(/[¿?¡!.,;:()"“”'’\-_/]/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+  function esc(w) { return w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function hasWord(n, w) { return new RegExp('(^| )' + esc(w) + '( |$)').test(n); }
+  function wordCount(n) { return n ? n.split(' ').length : 0; }
+  function clip(s, max) { s = String(s).trim().replace(/\s+/g, ' '); return s.length > max ? s.slice(0, max - 1) + '…' : s; }
+
+  var BRANDS = {
+    toyota: 'Toyota', volkswagen: 'Volkswagen', vw: 'Volkswagen', ford: 'Ford', chevrolet: 'Chevrolet', chevy: 'Chevrolet',
+    fiat: 'Fiat', renault: 'Renault', peugeot: 'Peugeot', citroen: 'Citroën', honda: 'Honda', nissan: 'Nissan',
+    hyundai: 'Hyundai', kia: 'Kia', jeep: 'Jeep', suzuki: 'Suzuki', chery: 'Chery', mitsubishi: 'Mitsubishi',
+    mercedes: 'Mercedes-Benz', bmw: 'BMW', audi: 'Audi', ram: 'RAM', dodge: 'Dodge'
+  };
+  var ALIAS = { vw: 'volkswagen', chevy: 'chevrolet' };
+  // [match words, brand key, display name, needs the brand in the same message]
+  var MODELS = [
+    ['corolla', 'toyota', 'Corolla'], ['etios', 'toyota', 'Etios'], ['hilux', 'toyota', 'Hilux'], ['yaris', 'toyota', 'Yaris'], ['sw4', 'toyota', 'SW4'], ['rav4', 'toyota', 'RAV4'], ['camry', 'toyota', 'Camry'],
+    ['gol trend', 'volkswagen', 'Gol Trend'], ['gol', 'volkswagen', 'Gol'], ['fox', 'volkswagen', 'Fox'], ['suran', 'volkswagen', 'Suran'], ['amarok', 'volkswagen', 'Amarok'], ['vento', 'volkswagen', 'Vento'],
+    ['polo', 'volkswagen', 'Polo'], ['virtus', 'volkswagen', 'Virtus'], ['bora', 'volkswagen', 'Bora'], ['golf', 'volkswagen', 'Golf'], ['saveiro', 'volkswagen', 'Saveiro'], ['taos', 'volkswagen', 'Taos'],
+    ['nivus', 'volkswagen', 'Nivus'], ['t cross', 'volkswagen', 'T-Cross'], ['up', 'volkswagen', 'up!', 1],
+    ['fiesta', 'ford', 'Fiesta'], ['focus', 'ford', 'Focus'], ['ranger', 'ford', 'Ranger'], ['ecosport', 'ford', 'EcoSport'], ['territory', 'ford', 'Territory'], ['maverick', 'ford', 'Maverick'],
+    ['falcon', 'ford', 'Falcon'], ['f 100', 'ford', 'F-100'], ['ka', 'ford', 'Ka', 1],
+    ['onix', 'chevrolet', 'Onix'], ['corsa', 'chevrolet', 'Corsa'], ['cruze', 'chevrolet', 'Cruze'], ['prisma', 'chevrolet', 'Prisma'], ['agile', 'chevrolet', 'Agile'], ['tracker', 'chevrolet', 'Tracker'],
+    ['s10', 'chevrolet', 'S10'], ['celta', 'chevrolet', 'Celta'], ['aveo', 'chevrolet', 'Aveo'], ['meriva', 'chevrolet', 'Meriva'], ['astra', 'chevrolet', 'Astra'], ['classic', 'chevrolet', 'Classic', 1], ['spin', 'chevrolet', 'Spin', 1],
+    ['palio', 'fiat', 'Palio'], ['siena', 'fiat', 'Siena'], ['cronos', 'fiat', 'Cronos'], ['argo', 'fiat', 'Argo'], ['toro', 'fiat', 'Toro', 1], ['strada', 'fiat', 'Strada'], ['fiorino', 'fiat', 'Fiorino'],
+    ['uno', 'fiat', 'Uno', 1], ['punto', 'fiat', 'Punto', 1], ['mobi', 'fiat', 'Mobi'], ['pulse', 'fiat', 'Pulse', 1], ['147', 'fiat', '147', 1], ['128', 'fiat', '128', 1], ['600', 'fiat', '600', 1], ['duna', 'fiat', 'Duna'],
+    ['clio', 'renault', 'Clio'], ['sandero', 'renault', 'Sandero'], ['logan', 'renault', 'Logan'], ['kangoo', 'renault', 'Kangoo'], ['duster', 'renault', 'Duster'], ['megane', 'renault', 'Mégane'],
+    ['fluence', 'renault', 'Fluence'], ['kwid', 'renault', 'Kwid'], ['stepway', 'renault', 'Stepway'], ['captur', 'renault', 'Captur'], ['oroch', 'renault', 'Oroch'], ['symbol', 'renault', 'Symbol'], ['12', 'renault', '12', 1],
+    ['206', 'peugeot', '206', 1], ['207', 'peugeot', '207', 1], ['208', 'peugeot', '208', 1], ['307', 'peugeot', '307', 1], ['308', 'peugeot', '308', 1], ['408', 'peugeot', '408', 1],
+    ['2008', 'peugeot', '2008', 1], ['3008', 'peugeot', '3008', 1], ['partner', 'peugeot', 'Partner', 1], ['504', 'peugeot', '504', 1], ['405', 'peugeot', '405', 1],
+    ['c3', 'citroen', 'C3'], ['c4', 'citroen', 'C4'], ['berlingo', 'citroen', 'Berlingo'], ['xsara', 'citroen', 'Xsara'],
+    ['civic', 'honda', 'Civic'], ['fit', 'honda', 'Fit', 1], ['city', 'honda', 'City', 1], ['hr v', 'honda', 'HR-V'], ['cr v', 'honda', 'CR-V'],
+    ['march', 'nissan', 'March', 1], ['versa', 'nissan', 'Versa'], ['sentra', 'nissan', 'Sentra'], ['frontier', 'nissan', 'Frontier'], ['kicks', 'nissan', 'Kicks'], ['tiida', 'nissan', 'Tiida'], ['note', 'nissan', 'Note', 1],
+    ['hb20', 'hyundai', 'HB20'], ['tucson', 'hyundai', 'Tucson'], ['creta', 'hyundai', 'Creta'], ['picanto', 'kia', 'Picanto'], ['sportage', 'kia', 'Sportage'], ['cerato', 'kia', 'Cerato'], ['rio', 'kia', 'Rio', 1],
+    ['renegade', 'jeep', 'Renegade'], ['compass', 'jeep', 'Compass'], ['swift', 'suzuki', 'Swift'], ['tiggo', 'chery', 'Tiggo'], ['l200', 'mitsubishi', 'L200'], ['lancer', 'mitsubishi', 'Lancer'], ['sprinter', 'mercedes', 'Sprinter']
+  ];
+
+  function detectCar(n, ctxBrand) {
+    var brandKey = null;
+    Object.keys(BRANDS).forEach(function (b) { if (!brandKey && hasWord(n, b)) brandKey = ALIAS[b] || b; });
+    var model = null;
+    for (var i = 0; i < MODELS.length; i++) {
+      var m = MODELS[i];
+      if (hasWord(n, m[0])) { if (m[3] && (brandKey || ctxBrand) !== m[1]) continue; model = m; break; }
+    }
+    if (!brandKey && !model) return null;
+    var bk = model ? model[1] : brandKey;
+    return { bk: bk, brand: BRANDS[bk], model: model ? model[2] : null, key: model ? model[0] : null, year: null };
+  }
+  function detectYear(n, car) {
+    var m = n.match(/(?:^| )(19[6-9]\d|20[0-3]\d)(?= |$)/g);
+    if (!m) return null;
+    for (var i = 0; i < m.length; i++) { var y = m[i].trim(); if (!car || car.key !== y) return y; }
+    return null;
+  }
+  var NOT_PLATE = ['del', 'las', 'los', 'una', 'uno', 'con', 'por', 'que', 'mas', 'sin', 'ano', 'the', 'and', 'for', 'are', 'was', 'has', 'son', 'dos', 'mod', 'hay', 'muy', 'auto', 'car'];
+  function detectPlate(n) {
+    var a = n.match(/(?:^| )([a-z]{2}) ?(\d{3}) ?([a-z]{2})(?= |$)/);
+    if (a) return (a[1] + ' ' + a[2] + ' ' + a[3]).toUpperCase();
+    var b = n.match(/(?:^| )([a-z]{3}) ?(\d{3})(?= |$)/);
+    if (b && NOT_PLATE.indexOf(b[1]) < 0) return (b[1] + ' ' + b[2]).toUpperCase();
+    return null;
+  }
+
+  var SYMPTOMS = [
+    { id: 'service', re: /\b(service|servis|servicio|cambio de aceite|cambiar el aceite|mantenimiento|revision general|vtv|chequeo|oil change|maintenance|check up|checkup|tune up)\b/,
+      es: 'Service / mantenimiento', en: 'Service / maintenance', ces: 'Service programado', cen: 'Scheduled service' },
+    { id: 'oil', re: /\b(aceite|aseite|aceyte|oil)\b/, es: 'Pierde aceite', en: 'Oil leak', ces: 'Junta, retén o manguera (a revisar)', cen: 'Gasket, seal or hose (to check)' },
+    { id: 'start', re: /\b(no arranca|no enciende|no prende|no quiere arrancar|won t start|wont start|doesn t start|doesnt start|not starting|won t turn on)\b/,
+      es: 'No arranca', en: 'Won’t start', ces: 'Batería, burro de arranque o combustible', cen: 'Battery, starter motor or fuel' },
+    { id: 'light', re: /\b(luz|luces|lucecita|lucesita|testigo|check engine|tablero|warning light|dashboard light|engine light)\b/,
+      es: 'Luz de testigo encendida', en: 'Warning light on', ces: 'Leer el código con escáner', cen: 'Read the fault code with a scanner' },
+    { id: 'brakes', re: /\b(freno|frenos|frena|brake|brakes|braking)\b/, es: 'Problema de frenos', en: 'Brake problem', ces: 'Pastillas, discos o líquido de frenos', cen: 'Pads, discs or brake fluid' },
+    { id: 'noise', re: /\b(ruido|ruidos|ruidito|suena|golpeteo|chirrido|chilla|noise|noises|squeak|squeaks|rattle|rattles|clunk)\b/, es: 'Hace ruido', en: 'Strange noise', ces: 'Tren delantero, escape o rodamientos', cen: 'Suspension, exhaust or bearings' },
+    { id: 'heat', re: /\b(recalienta|se calienta|temperatura|radiador|overheat|overheating|overheats|coolant)\b/, es: 'Recalienta', en: 'Overheating', ces: 'Sistema de refrigeración', cen: 'Cooling system' },
+    { id: 'smoke', re: /\b(humo|smoke|smoking)\b/, es: 'Sale humo', en: 'Smoke', ces: 'Motor o escape', cen: 'Engine or exhaust' },
+    { id: 'battery', re: /\b(bateria|battery|alternador|alternator)\b/, es: 'Batería', en: 'Battery', ces: 'Batería o alternador', cen: 'Battery or alternator' },
+    { id: 'clutch', re: /\b(embrague|caja de cambios|cambios|clutch|gearbox|transmission)\b/, es: 'Embrague o caja', en: 'Clutch or gearbox', ces: 'Embrague o caja de cambios', cen: 'Clutch or gearbox' },
+    { id: 'tyres', re: /\b(goma|gomas|cubierta|cubiertas|neumatico|neumaticos|pinchada|pinchadura|alineacion|balanceo|tire|tires|tyre|tyres|flat|alignment)\b/, es: 'Neumáticos o alineación', en: 'Tyres or alignment', ces: 'Neumáticos, alineación y balanceo', cen: 'Tyres, alignment and balancing' },
+    { id: 'body', re: /\b(chasis|carroceria|chapa|paragolpes|guardabarros|choque|choco|chocado|chocaron|abollado|abollada|abolladura|golpe|golpeado|golpeada|rayado|rayada|rayon|dent|dented|bumper|fender|crash|crashed|body damage)\b/,
+      es: 'Daño en chapa o chasis', en: 'Body or chassis damage', ces: 'Revisión de chapa y estructura', cen: 'Bodywork and frame check' },
+    { id: 'lamps', re: /\b(faro|faros|farol|faroles|optica|opticas|giro|guinio|lampara|headlight|headlights|bulb|indicator)\b/,
+      es: 'Luces o faros', en: 'Lights', ces: 'Lámparas, fusibles o instalación', cen: 'Bulbs, fuses or wiring' },
+    { id: 'elec', re: /\b(levantavidrios|levanta vidrios|alarma|stereo|estereo|cierre centralizado|fusible|fusibles|electrico|electrica|power window|alarm|fuse|wiring)\b/,
+      es: 'Parte eléctrica', en: 'Electrical problem', ces: 'Fusibles o instalación eléctrica', cen: 'Fuses or wiring' },
+    { id: 'ac', re: /\b(aire acondicionado|a c|climatizador|air conditioning|aircon)\b/, es: 'Aire acondicionado', en: 'Air conditioning', ces: 'Gas o compresor del aire', cen: 'Refrigerant or compressor' },
+    { id: 'steer', re: /\b(direccion|volante|steering)\b/, es: 'Dirección', en: 'Steering', ces: 'Dirección o tren delantero', cen: 'Steering or front suspension' },
+    { id: 'susp', re: /\b(suspension|amortiguador|amortiguadores|shock|shocks)\b/, es: 'Suspensión', en: 'Suspension', ces: 'Amortiguadores o bujes', cen: 'Shocks or bushings' },
+    { id: 'vibe', re: /\b(vibra|vibracion|tiembla|vibrates|vibration|shakes|shaking)\b/, es: 'Vibra', en: 'Vibration', ces: 'Balanceo, cardán o soportes de motor', cen: 'Balancing, driveshaft or engine mounts' }
+  ];
+  var UNKNOWN = { id: 'unknown', es: 'A diagnosticar (el cliente no sabe qué tiene)', en: 'To be diagnosed (customer isn’t sure)', ces: 'Revisión general en el taller', cen: 'General check at the shop' };
+  var VAGUE = /\b(no anda|no funciona|anda mal|se rompio|se me rompio|esta roto|esta rota|roto|rota|tiene un problema|tiene algo|le pasa algo|falla|fallando|not working|isn t working|isnt working|broke down|broken|has a problem|something wrong|acting up)\b/;
+  var DONT_KNOW = /\b(no se|no lo se|ni idea|no tengo idea|no sabria|ni se|no estoy seguro|i don t know|i dont know|no idea|not sure|dunno)\b/;
+  var QUESTION_START = /^(que|como|cuando|donde|quien|quienes|cual|cuales|por que|me recomendas|recomendame|sabes|what|how|when|where|who|which|why|can you|do you)\b/;
+  var CARWORDS = /\b(auto|coche|carro|vehiculo|camioneta|motor|rueda|ruedas|llanta|llantas|puerta|puertas|vidrio|ventanilla|bocina|volante|pedal|pedales|escape|silenciador|baul|capot|limpiaparabrisas|espejo|asiento|cinturon|nafta|gnc|combustible|tanque|km|kilometros|bujia|bujias|correa|bomba|cerradura|llave|chasis|chapa|parabrisas|hace|suena|tira|anda|frena|dobla|acelera|pierde|gotea|roto|rota|rompio|car|engine|wheel|door|window|horn|exhaust|fuel|makes|sounds|leaks|pulls|broken)\b/;
+
+  var RE = {
+    status: /\b(ya esta|esta listo|estara listo|ya lo termin\w*|terminaron|esta terminado|puedo pasar a buscar\w*|paso a buscar\w*|lo puedo buscar|puedo buscar\w*|retirar\w*|lo retiro|como va|como viene|novedades|avances|para cuando|cuando lo tengo|cuando esta|ready|is it done|finished yet|pick it up|pick up|any news|any update|status)\b/,
+    turno: /\b(turno|turnos|cita|agendar|reservar|sacar turno|llevar\w*|lo llevo|traer\w*|lo traigo|pasar con el auto|que lo vean|que lo revisen|revisar\w*|revisen|mirarlo|arreglar\w*|reparar\w*|appointment|book|booking|schedule|bring it|take a look|have a look|fix|repair)\b/,
+    greet: /^(hola+|ola+|holis|buenas|buen dia|buenos dias|buenas tardes|buenas noches|que onda|hey|hi|hello|que tal)\b/,
+    bye: /\b(chau|chao|adios|hasta luego|nos vemos|bye|goodbye|see you)\b/,
+    thanks: /\b(gracias|muchas gracias|genial|perfecto|barbaro|dale|ok|okey|joya|buenisimo|thanks|thank you|great|perfect|cool|nice)\b/,
+    price: /\b(cuanto (sale|cuesta|cobran|me sale|seria)|precio|precios|presupuesto|costo|how much|price|prices|quote|cost)\b/,
+    hours: /\b(horario|horarios|abren|cierran|atienden|a que hora|que dias|opening|hours|open)\b/,
+    where: /\b(donde (estan|queda|quedan)|direccion|ubicacion|where are you|address|location)\b/,
+    human: /\b(hablar con|una persona|humano|con el mecanico|atendeme|llamame|call me|talk to|speak to|human|real person)\b/,
+    cancel: /\b(cancelar|cancelo|no voy a ir|cancel)\b/
+  };
+
+  function detectSymptoms(n) {
+    var list = [];
+    SYMPTOMS.forEach(function (s) { if (s.re.test(n)) list.push(s); });
+    if (list.some(function (s) { return s.id === 'service'; }) && /\b(cambio de aceite|cambiar el aceite|oil change)\b/.test(n)) {
+      list = list.filter(function (s) { return s.id !== 'oil'; });
+    }
+    return { list: list, vague: VAGUE.test(n) };
+  }
+
+  function carLabel(c) {
+    if (!c) return '';
+    return [c.model ? c.brand + ' ' + c.model : c.brand, c.year].filter(Boolean).join(' ');
+  }
+  function problemLabels(p, lang) {
+    if (!p) return [];
+    if (p.raw) return ['“' + p.raw + '”'];
+    return p.list.map(function (s) { return s[lang]; });
+  }
+  function problemCauses(p, lang) {
+    if (!p || p.raw) return [];
+    return p.list.slice(0, 2).map(function (s) { return s[lang === 'en' ? 'cen' : 'ces']; });
+  }
+
+  function createState() {
+    return { stage: 'idle', car: null, problem: null, quote: '', greeted: false, miss: 0, unsure: 0, pending: null, lastCar: null, watching: {}, seq: 0, lastBot: '', lastDetect: '', lastIntent: '' };
+  }
+
+  function findShopCar(shop, c, plate) {
+    var hit = null;
+    shop.forEach(function (s) {
+      if (hit) return;
+      if (plate && s.plate.replace(/ /g, '') === plate.replace(/ /g, '')) hit = s;
+      else if (c && c.key && s.key === c.key) hit = s;
+    });
+    if (!hit && c && !c.key) {
+      var same = shop.filter(function (s) { return s.brand === c.brand; });
+      if (same.length === 1) hit = same[0];
+    }
+    return hit;
+  }
+
+  var FILLER = ['es', 'un', 'una', 'tengo', 'mi', 'hola', 'holaa', 'ola', 'buenas', 'buen', 'buenos', 'dia', 'dias', 'tardes', 'noches', 'y', 'que', 'auto', 'coche', 'car', 'del', 'modelo', 'ano', 'its', 'it', 's', 'a', 'my', 'i', 'have', 'and', 'is', 'the', 'con', 'de', 'hi', 'hello', 'hey'];
+  var TAIL = ['del', 'de', 'mi', 'el', 'la', 'un', 'una', 'y', 'of', 'my', 'the', 'on', 'in', 'a', 'and', 'en', 'con'];
+  function problemPhrase(text, car, year, plate) {
+    var drop = {};
+    if (car) {
+      Object.keys(BRANDS).forEach(function (b) { if (BRANDS[b] === car.brand) drop[b] = 1; });
+      if (car.key) car.key.split(' ').forEach(function (w) { drop[w] = 1; });
+    }
+    if (year) drop[year] = 1;
+    if (plate) plate.toLowerCase().split(' ').forEach(function (w) { drop[w] = 1; });
+    var words = String(text).trim().split(/\s+/).filter(function (w) { return !drop[norm(w)]; });
+    while (words.length && (FILLER.indexOf(norm(words[0])) >= 0 || !norm(words[0]))) words.shift();
+    while (words.length && (TAIL.indexOf(norm(words[words.length - 1])) >= 0 || !norm(words[words.length - 1]))) words.pop();
+    var out = words.join(' ').replace(/^[,.;:\s]+|[,.;:\s]+$/g, '');
+    return wordCount(norm(out)) >= 2 ? clip(out, 80) : '';
+  }
+
+  /* Returns a list of outputs:
+     {type:'detect', key} · {type:'bot', key, params} · {type:'derive', text} · {type:'request', id, car, problem, quote} · {type:'watch', id} */
+  function handle(st, text, shop) {
+    var n = norm(text), out = [];
+    var car = detectCar(n, st.car && st.car.bk), year = detectYear(n, car), plate = detectPlate(n), sy = detectSymptoms(n);
+    if (car) car.year = year;
+    var wc = wordCount(n);
+    var is = {};
+    Object.keys(RE).forEach(function (k) { is[k] = RE[k].test(n); });
+    is.thanks = is.thanks && wc <= 5;
+    is.bye = is.bye && wc <= 5;
+    is.greetOnly = is.greet && wc <= 3;
+    var hasProblem = sy.list.length > 0;
+    var question = /\?/.test(text) || QUESTION_START.test(n);
+    var dontKnow = DONT_KNOW.test(n) && !hasProblem;
+    var carTalk = CARWORDS.test(n);
+    var inFlow = st.stage === 'await_problem' || st.stage === 'await_car';
+
+    function bot(key, p) {
+      if (key === st.lastBot && VARIANT[key]) key = VARIANT[key];
+      st.lastBot = key;
+      out.push({ type: 'bot', key: key, params: p || {} });
+    }
+    function detect(key) { if (st.lastDetect !== key) out.push({ type: 'detect', key: key }); st.lastDetect = key; }
+    function derive(key) { st.lastIntent = 'derive'; detect('det_derive'); out.push({ type: 'derive', text: text }); bot(key || 'derive'); }
+    function status(c, pl) {
+      st.lastIntent = 'status';
+      detect('det_status');
+      var s = findShopCar(shop, c, pl);
+      if (!s) { out.push({ type: 'derive', text: text }); bot('status_unknown', { car: c ? carLabel(c) : pl }); return; }
+      st.lastCar = { bk: s.bk, brand: s.brand, model: s.model, key: s.key, year: s.year };
+      if (s.ready) bot('status_ready', { car: s.label });
+      else { st.watching[s.id] = true; out.push({ type: 'watch', id: s.id }); bot('status_wait', { car: s.label }); }
+    }
+    function mergeCar() {
+      if (car) {
+        if (st.car && !car.model && st.car.brand === car.brand) st.car.year = car.year || st.car.year;
+        else st.car = { bk: car.bk, brand: car.brand, model: car.model, key: car.key, year: car.year || (st.car && st.car.key === car.key ? st.car.year : null) };
+        return true;
+      }
+      if (year && st.car) { st.car.year = year; return true; }
+      return false;
+    }
+
+    // 1. Waiting for the car of a status question
+    if (st.stage === 'await_status' && !is.turno && !hasProblem && !sy.vague) {
+      if (car || plate) { st.stage = 'idle'; status(car, plate); return out; }
+      st.miss++;
+      if (st.miss >= 2) { st.stage = 'idle'; st.miss = 0; derive(); } else { detect('det_status'); bot('status_retry'); }
+      return out;
+    }
+    // 2. Status question (or a car named right after one)
+    if ((is.status || (st.lastIntent === 'status' && (car || plate) && wc <= 5)) && !hasProblem && !is.turno && !sy.vague) {
+      var c = car || (plate ? null : (st.car || st.lastCar));
+      if (c || plate) { st.stage = 'idle'; status(c, plate); }
+      else { st.stage = 'await_status'; st.miss = 0; st.lastIntent = 'status'; detect('det_status'); bot('ask_status_car'); }
+      return out;
+    }
+    // 3. Things only the mechanic can answer
+    if (is.cancel) { derive('cancel'); return out; }
+    if (is.price) { derive('price'); return out; }
+    if (is.human) { derive('human'); return out; }
+    if (!hasProblem && !car && (is.hours || is.where)) { detect('det_info'); bot(is.hours ? 'hours' : 'where'); return out; }
+
+    // 4. Appointment flow
+    var startsFlow = is.turno || hasProblem || sy.vague || (car && !question) || (inFlow && (car || year || plate));
+    if (startsFlow || inFlow) {
+      if (st.stage === 'pending' && !hasProblem && !car && !sy.vague) { detect('det_turno'); bot('pending'); return out; }
+      var learned = mergeCar();
+      if (hasProblem) { st.problem = { list: sy.list }; st.quote = clip(text, 120); learned = true; }
+      else {
+        var phrase = (sy.vague || carTalk || st.stage === 'await_problem') ? problemPhrase(text, car, year, plate) : '';
+        var core = norm(phrase).replace(/^(mi |el |my |the )?(auto |coche |car )/, '');
+        var vagueOnly = /^(no anda|no funciona|anda mal|se rompio|se me rompio|esta roto|esta rota|tiene un problema|tiene algo|le pasa algo|falla|not working|isn t working|isnt working|broke down|broken|is broken|has a problem)$/.test(core);
+        var describes = phrase && !vagueOnly && (sy.vague || carTalk || (st.stage === 'await_problem' && !question && !dontKnow && !is.thanks && !is.greetOnly && !is.bye));
+        if (describes) { st.problem = { raw: phrase }; st.quote = clip(text, 120); learned = true; }
+      }
+      if (!learned && inFlow && !startsFlow) {
+        if (is.thanks || is.greetOnly || is.bye) { /* fall through to small talk below */ }
+        else if (dontKnow) {
+          st.unsure = (st.unsure || 0) + 1;
+          if (st.unsure >= 2 && st.car && st.car.model && st.stage === 'await_problem') { st.problem = { list: [UNKNOWN] }; st.quote = clip(text, 120); return flow(false); }
+          detect('det_turno');
+          if (st.unsure >= 2) { st.stage = 'idle'; st.unsure = 0; derive('derive_unsure'); return out; }
+          bot(st.stage === 'await_car' ? 'ask_car_hint' : 'ask_problem_hint', { car: carLabel(st.car) });
+          return out;
+        } else if (question || wc >= 4) { st.stage = 'idle'; st.miss = 0; derive(); return out; }
+        else {
+          st.miss++;
+          if (st.miss >= 2) { st.stage = 'idle'; st.miss = 0; derive(); return out; }
+          return flow(false);
+        }
+      } else {
+        return flow(is.greet && !st.greeted);
+      }
+    }
+
+    // 5. Small talk
+    if (is.thanks) { bot('thanks'); return out; }
+    if (is.bye) { bot('bye'); return out; }
+    if (is.greet && wc <= 4) { st.greeted = true; bot('greet'); return out; }
+    derive();
+    return out;
+
+    function flow(sayHi) {
+      st.lastIntent = 'turno';
+      detect('det_turno');
+      var haveCar = st.car && st.car.model;
+      if (st.problem && haveCar) {
+        st.seq++;
+        var id = 'r' + st.seq;
+        out.push({ type: 'request', id: id, car: carLabel(st.car), problem: st.problem, quote: st.quote });
+        bot('sent', { car: carLabel(st.car), problem: st.problem });
+        st.stage = 'pending'; st.pending = id; st.lastCar = st.car; st.car = null; st.problem = null; st.miss = 0; st.unsure = 0;
+        return out;
+      }
+      if (!st.problem && !st.car) { st.stage = 'await_problem'; bot(sayHi ? 'ask_both_hi' : 'ask_both'); st.greeted = true; return out; }
+      if (!st.problem) { st.stage = 'await_problem'; bot(haveCar ? 'ask_problem' : 'ask_model_problem', { car: carLabel(st.car), brand: st.car.brand }); return out; }
+      if (!st.car) { st.stage = 'await_car'; bot('ask_car', { problem: st.problem }); return out; }
+      st.stage = 'await_car'; bot('ask_model', { brand: st.car.brand, problem: st.problem });
+      return out;
+    }
+  }
+  var VARIANT = { ask_both: 'ask_both_again', ask_both_hi: 'ask_both_again', ask_problem: 'ask_problem_again', ask_car: 'ask_car_again', ask_model: 'ask_car_again', ask_model_problem: 'ask_problem_again', status_retry: 'ask_status_car' };
+
+  function onTick(st, car, ready) {
+    if (!ready || !st.watching[car.id]) return [];
+    delete st.watching[car.id];
+    return [{ type: 'bot', key: 'ready_push', params: { car: car.label } }];
+  }
+  function onDecision(st, reqId, accepted, slot) {
+    if (st.pending === reqId) { st.pending = null; if (st.stage === 'pending') st.stage = 'idle'; }
+    st.lastBot = accepted ? 'accepted' : 'declined';
+    return [{ type: 'bot', key: accepted ? 'accepted' : 'declined', params: { slot: slot } }];
+  }
+
+  return {
+    norm: norm, detectCar: detectCar, detectPlate: detectPlate, detectSymptoms: detectSymptoms, carLabel: carLabel,
+    problemLabels: problemLabels, problemCauses: problemCauses, createState: createState, handle: handle, onTick: onTick, onDecision: onDecision
+  };
+})();
+if (typeof module !== 'undefined') module.exports = BotEngine;
+
 /* Small three.js kit shared by the hero and the project dioramas.
    No environment maps (they fail on some phones): plain lights only, so materials always show. */
 var Kit3D = (function () {
@@ -2256,25 +2634,348 @@ function initVideo(root, getLang, reduced) {
   return { relabel: function () { sig = ''; lastCursor = ''; render(true); setPlaying(playing); bar.setAttribute('aria-label', L().pos); } };
 }
 
+/* "Quiero probarlo" view: a working chat (BotEngine) plus the mechanic's panel. */
+function initTry(root, getLang, reduced) {
+  'use strict';
+  if (!root || typeof BotEngine === 'undefined') return null;
+  var E = BotEngine;
+  var $ = function (s) { return root.querySelector(s); };
+  var chatEl = $('#tchat'), chipsEl = $('#tchips'), form = $('#tform'), input = $('#tinput'), panelEl = $('#tpanel'),
+      grid = $('.try-grid'), badge = $('#tbadge'), tabs = root.querySelectorAll('[data-pane]');
+
+  var T = {
+    es: {
+      ask_both_hi: '¡Hola! Soy una respuesta automática. Compartime el problema que tenga tu auto y qué modelo es.',
+      ask_both: 'Contame qué problema tiene tu auto y qué modelo es.',
+      ask_car: 'Entendido: {problem}. ¿Qué auto es? Decime marca, modelo y año.',
+      ask_model: '¿Qué modelo de {brand} es, y de qué año?',
+      ask_problem: 'Perfecto, un {car}. ¿Qué problema tiene?',
+      ask_model_problem: 'Un {brand}, perfecto. ¿Qué modelo es y qué problema tiene?',
+      sent: '¡Gracias! Le pasé tu pedido al mecánico: {car}, {problem}. En breve te confirma el turno.',
+      pending: 'Tu pedido ya está con el mecánico. Apenas lo confirme, te aviso por acá.',
+      ask_status_car: '¿Por qué auto me preguntás? Decime el modelo o la patente.',
+      status_ready: '¡Sí! Tu {car} ya está listo ✓ Podés pasar a buscarlo de 8 a 18 h.',
+      status_wait: 'Todavía no. Tu {car} sigue en el taller. Te aviso apenas el mecánico lo marque como listo.',
+      status_unknown: 'No encuentro un {car} entre los autos que están en el taller. Le paso tu consulta al mecánico.',
+      status_retry: 'No identifiqué el auto. Probá con el modelo (por ejemplo, Corolla) o la patente (por ejemplo, AB 123 CD).',
+      ready_push: '¡Buenas noticias! Tu {car} ya está listo ✓ Podés pasar a buscarlo.',
+      accepted: '¡Listo! El mecánico confirmó tu turno para {slot}. Te esperamos en el taller.',
+      declined: 'El mecánico no puede en ese horario. Te va a escribir para coordinar otro día.',
+      price: 'El presupuesto lo arma el mecánico después de ver el auto. Le paso tu consulta y te responde él.',
+      hours: 'El taller atiende de lunes a viernes de 8 a 18 h y los sábados de 8 a 12 h.',
+      where: 'Este taller es de prueba, así que no tiene dirección. En uno real, acá iría la dirección con un link al mapa.',
+      human: 'Listo, le aviso al mecánico para que te escriba él.',
+      derive: 'Esa consulta no la puedo responder yo, así que se la paso al mecánico. Te va a contestar él por acá.',
+      thanks: '¡De nada! Cualquier cosa, escribime por acá.',
+      greet: '¡Hola! Soy la respuesta automática del taller. Puedo decirte si tu auto ya está listo o tomar un pedido de turno. ¿En qué te ayudo?',
+      cancel: 'Le aviso al mecánico que querés cancelar.',
+      ask_both_again: 'Para pedirte un turno necesito dos cosas: qué le pasa al auto y qué modelo es. Por ejemplo: “Es un Gol 2010 y hace ruido al frenar”.',
+      ask_problem_again: '¿Me contás qué le pasa al {car}? Puede ser un ruido, una pérdida, una luz en el tablero, que no arranca, un golpe…',
+      ask_car_again: 'Necesito el modelo para pasarle el pedido al mecánico. ¿Es un Gol, un Corolla, un 208…? Si sabés el año, mejor.',
+      ask_problem_hint: 'No pasa nada. Contame qué notás: ruidos, humo, pérdidas, una luz en el tablero, que no arranca o que tira para un costado.',
+      ask_car_hint: 'Tranqui. ¿Me decís al menos la marca y el modelo? Lo ves atrás del auto o en la cédula verde.',
+      derive_unsure: 'Mejor que lo vea el mecánico. Le paso tu consulta y te escribe para coordinar.',
+      bye: '¡Chau! Cuando quieras, escribime por acá.',
+      and: ' y ',
+      det_turno: 'Detectado: pedido de turno', det_status: 'Detectado: consulta de estado', det_derive: 'Derivado al mecánico', det_info: 'Detectado: consulta general',
+      empty: 'Escribí como si fueras un cliente del taller, o tocá una sugerencia.',
+      placeholder: 'Escribí tu mensaje…',
+      chips: ['Hola, mi auto no anda', 'Es un Corolla 2007 y pierde aceite', '¿Ya está el Corolla?', 'Quiero turno para un service', '¿Cuánto sale un cambio de aceite?', '¿Me recomendás una serie?'],
+      reqs: 'Pedidos de turno', reqs_empty: 'Todavía no hay pedidos. Escribí como cliente, por ejemplo: “Hola, mi auto no anda”.',
+      req_n: 'Solicitud', f_car: 'Auto', f_prob: 'Problema', f_cause: 'Posible causa', f_quote: 'Mensaje del cliente', f_slot: 'Turno sugerido',
+      no_cause: 'A diagnosticar en el taller', accept: 'Aceptar', decline: 'Rechazar', st_accepted: 'Aceptado', st_declined: 'Rechazado',
+      cars: 'Autos en el taller', ready: 'Listo', agenda: 'Agenda', busy: 'Ocupado', free: 'Libre', held: 'Reservado', booked: 'Confirmado',
+      derived: 'Consultas derivadas', derived_empty: 'Nada por ahora.', ready_label: 'Marcar como listo:'
+    },
+    en: {
+      ask_both_hi: 'Hi! This is an automated reply. Tell me what’s wrong with your car and what model it is.',
+      ask_both: 'Tell me what’s wrong with your car and what model it is.',
+      ask_car: 'Got it: {problem}. What car is it? Tell me the make, model and year.',
+      ask_model: 'Which {brand} model is it, and what year?',
+      ask_problem: 'Great, a {car}. What’s the problem?',
+      ask_model_problem: 'A {brand}, great. Which model is it and what’s the problem?',
+      sent: 'Thanks! I’ve sent your request to the mechanic: {car}, {problem}. They’ll confirm your appointment shortly.',
+      pending: 'Your request is already with the mechanic. I’ll message you here as soon as they confirm.',
+      ask_status_car: 'Which car are you asking about? Tell me the model or the licence plate.',
+      status_ready: 'Yes! Your {car} is ready ✓ You can pick it up between 8 am and 6 pm.',
+      status_wait: 'Not yet. Your {car} is still in the shop. I’ll let you know as soon as the mechanic marks it ready.',
+      status_unknown: 'I can’t find a {car} among the cars in the shop. I’ll pass your question to the mechanic.',
+      status_retry: 'I couldn’t tell which car. Try the model (for example, Corolla) or the plate (for example, AB 123 CD).',
+      ready_push: 'Good news! Your {car} is ready ✓ You can pick it up.',
+      accepted: 'All set! The mechanic confirmed your appointment for {slot}. See you at the shop.',
+      declined: 'The mechanic can’t make that time. They’ll message you to arrange another day.',
+      price: 'The mechanic prepares the quote after seeing the car. I’ll pass your question on and they’ll reply.',
+      hours: 'The shop is open Monday to Friday, 8 am to 6 pm, and Saturdays 8 am to noon.',
+      where: 'This is a demo shop, so it has no address. A real one would show its address and a map link here.',
+      human: 'Sure, I’ll ask the mechanic to message you directly.',
+      derive: 'I can’t answer that one, so I’m passing it to the mechanic. They’ll reply here.',
+      thanks: 'You’re welcome! Message me here anytime.',
+      greet: 'Hi! I’m the shop’s automated assistant. I can tell you if your car is ready or take an appointment request. How can I help?',
+      cancel: 'I’ll let the mechanic know you want to cancel.',
+      ask_both_again: 'To book you in I need two things: what’s wrong with the car and what model it is. For example: “It’s a 2010 Golf and it squeaks when braking”.',
+      ask_problem_again: 'Can you tell me what’s wrong with the {car}? A noise, a leak, a warning light, it won’t start, a dent…',
+      ask_car_again: 'I need the model to send the request to the mechanic. Is it a Golf, a Corolla, a 208…? The year helps too.',
+      ask_problem_hint: 'No problem. Tell me what you notice: noises, smoke, leaks, a warning light, it won’t start or it pulls to one side.',
+      ask_car_hint: 'No worries. Can you tell me at least the make and model? It’s on the back of the car or on the registration card.',
+      derive_unsure: 'Better if the mechanic takes a look. I’ll pass your message on and they’ll contact you to arrange it.',
+      bye: 'Bye! Message me here whenever you need.',
+      and: ' and ',
+      det_turno: 'Detected: appointment request', det_status: 'Detected: status question', det_derive: 'Passed to the mechanic', det_info: 'Detected: general question',
+      empty: 'Write as if you were one of the shop’s customers, or tap a suggestion.',
+      placeholder: 'Type your message…',
+      chips: ['Hi, my car isn’t working', 'It’s a 2007 Corolla and it’s leaking oil', 'Is the Corolla ready?', 'I’d like to book a service', 'How much is an oil change?', 'Can you recommend a TV series?'],
+      reqs: 'Appointment requests', reqs_empty: 'No requests yet. Write as a customer, for example: “Hi, my car isn’t working”.',
+      req_n: 'Request', f_car: 'Car', f_prob: 'Problem', f_cause: 'Possible cause', f_quote: 'Customer’s message', f_slot: 'Suggested slot',
+      no_cause: 'To be diagnosed at the shop', accept: 'Accept', decline: 'Decline', st_accepted: 'Accepted', st_declined: 'Declined',
+      cars: 'Cars in the shop', ready: 'Ready', agenda: 'Schedule', busy: 'Taken', free: 'Free', held: 'On hold', booked: 'Booked',
+      derived: 'Passed to the mechanic', derived_empty: 'Nothing yet.', ready_label: 'Mark as ready:'
+    }
+  };
+  var SHOP0 = [
+    { id: 'corolla', bk: 'toyota', key: 'corolla', brand: 'Toyota', model: 'Corolla', year: '2007', label: 'Toyota Corolla 2007', plate: 'AB 123 CD', ready: false },
+    { id: 'gol', bk: 'volkswagen', key: 'gol trend', brand: 'Volkswagen', model: 'Gol Trend', year: '2015', label: 'VW Gol Trend 2015', plate: 'AC 456 EF', ready: true },
+    { id: 'fiesta', bk: 'ford', key: 'fiesta', brand: 'Ford', model: 'Fiesta', year: '2012', label: 'Ford Fiesta 2012', plate: 'AD 789 GH', ready: false }
+  ];
+  var SLOTS0 = [
+    ['s1', 'Lun 16', 'Mon 16', '9:00', '9:00 am', 'el lunes 16 a las 9:00', 'Monday the 16th at 9:00 am', 'busy'],
+    ['s2', 'Lun 16', 'Mon 16', '11:00', '11:00 am', 'el lunes 16 a las 11:00', 'Monday the 16th at 11:00 am', 'busy'],
+    ['s3', 'Mar 17', 'Tue 17', '9:00', '9:00 am', 'el martes 17 a las 9:00', 'Tuesday the 17th at 9:00 am', 'free'],
+    ['s4', 'Mar 17', 'Tue 17', '11:30', '11:30 am', 'el martes 17 a las 11:30', 'Tuesday the 17th at 11:30 am', 'free'],
+    ['s5', 'Mié 18', 'Wed 18', '10:30', '10:30 am', 'el miércoles 18 a las 10:30', 'Wednesday the 18th at 10:30 am', 'free'],
+    ['s6', 'Jue 19', 'Thu 19', '9:00', '9:00 am', 'el jueves 19 a las 9:00', 'Thursday the 19th at 9:00 am', 'free']
+  ];
+  var CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 13c2.3 1.5 4 3.4 5.3 5.8C12 12.2 15.8 7.2 20.5 3.5"/></svg>';
+  var S;
+
+  function reset() {
+    S = {
+      bot: E.createState(), shop: SHOP0.map(function (c) { return Object.assign({}, c); }),
+      slots: SLOTS0.map(function (s) { return { id: s[0], d: { es: s[1], en: s[2] }, h: { es: s[3], en: s[4] }, long: { es: s[5], en: s[6] }, state: s[7] }; }),
+      msgs: [], reqs: [], derived: [], queue: [], typing: false, tab: 'client', unseen: 0
+    };
+  }
+  reset();
+
+  function lang() { return getLang() === 'en' ? 'en' : 'es'; }
+  function tx() { return T[lang()]; }
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function lowerFirst(s) { return s.charAt(0) === '“' ? s : s.charAt(0).toLowerCase() + s.slice(1); }
+  function slotById(id) { return S.slots.filter(function (s) { return s.id === id; })[0]; }
+  function clock() {
+    try { return new Intl.DateTimeFormat(lang() === 'en' ? 'en-US' : 'es-AR', { hour: '2-digit', minute: '2-digit', hour12: lang() === 'en' }).format(new Date()); }
+    catch (e) { return ''; }
+  }
+  function fill(key, p) {
+    var s = tx()[key] || key;
+    p = p || {};
+    return s.replace(/\{(\w+)\}/g, function (_, k) {
+      if (k === 'problem') return E.problemLabels(p.problem, lang()).map(lowerFirst).join(tx().and);
+      if (k === 'slot') { var sl = slotById(p.slot); return sl ? sl.long[lang()] : ''; }
+      return p[k] != null ? p[k] : '';
+    });
+  }
+
+  // ---------------------------------------------------------------- conversation
+  function pushBot(items) {
+    items.forEach(function (o) { S.queue.push(o); });
+    drain();
+  }
+  function drain() {
+    if (S.typing || !S.queue.length) return;
+    var o = S.queue.shift();
+    if (o.type === 'detect') { S.msgs.push({ who: 'd', key: o.key }); render(); drain(); return; }
+    S.typing = true; render();
+    var delay = reduced ? 0 : Math.min(1300, 550 + fill(o.key, o.params).length * 9);
+    setTimeout(function () {
+      S.typing = false;
+      S.msgs.push({ who: 'b', key: o.key, params: o.params });
+      render(); drain();
+    }, delay);
+  }
+  function send(text) {
+    text = String(text || '').trim();
+    if (!text) return;
+    S.msgs.push({ who: 'c', text: text.slice(0, 280) });
+    var out = E.handle(S.bot, text, S.shop);
+    var toBot = [], panelNews = 0;
+    out.forEach(function (o) {
+      if (o.type === 'request') {
+        var free = S.slots.filter(function (s) { return s.state === 'free'; })[0];
+        if (free) free.state = 'held';
+        S.reqs.unshift({ id: o.id, n: S.reqs.length + 1, car: o.car, problem: o.problem, quote: o.quote, slot: free ? free.id : null, status: 'new', time: clock() });
+        panelNews++;
+      } else if (o.type === 'derive') {
+        S.derived.unshift({ text: o.text, time: clock() }); panelNews++;
+      } else if (o.type === 'bot' || o.type === 'detect') toBot.push(o);
+    });
+    if (panelNews && S.tab === 'client') S.unseen += panelNews;
+    render();
+    pushBot(toBot);
+  }
+  function decide(req, ok) {
+    if (req.status !== 'new') return;
+    req.status = ok ? 'accepted' : 'declined';
+    var sl = slotById(req.slot);
+    if (sl) sl.state = ok ? 'booked' : 'free';
+    render();
+    pushBot(E.onDecision(S.bot, req.id, ok, req.slot));
+  }
+  function toggleCar(car) {
+    car.ready = !car.ready;
+    render();
+    pushBot(E.onTick(S.bot, car, car.ready));
+  }
+
+  // ---------------------------------------------------------------- render
+  var lastFocus = null;
+  function render() {
+    var t = tx();
+    input.setAttribute('placeholder', t.placeholder);
+    var sendBtn = form.querySelector('.send'); if (sendBtn) sendBtn.setAttribute('aria-label', lang() === 'en' ? 'Send' : 'Enviar');
+    // chat
+    chatEl.textContent = '';
+    if (!S.msgs.length) chatEl.appendChild(el('p', 'chat-empty', t.empty));
+    S.msgs.forEach(function (m, i) {
+      var text = m.who === 'c' ? m.text : m.who === 'd' ? t[m.key] : fill(m.key, m.params);
+      var n = el('div', 'msg msg--' + m.who, text);
+      if (i === S.msgs.length - 1 && !reduced) n.classList.add('pop');
+      chatEl.appendChild(n);
+    });
+    if (S.typing) { var ty = el('div', 'typing'); ty.innerHTML = '<i></i><i></i><i></i>'; chatEl.appendChild(ty); }
+    chatEl.scrollTop = chatEl.scrollHeight;
+    // chips
+    chipsEl.textContent = '';
+    t.chips.forEach(function (c) {
+      var b = el('button', 'chip', c); b.type = 'button';
+      b.addEventListener('click', function () { send(c); });
+      chipsEl.appendChild(b);
+    });
+    renderPanel(t);
+    // tabs (phone layout)
+    grid.setAttribute('data-tab', S.tab);
+    tabs.forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-pane') === S.tab ? 'true' : 'false'); });
+    badge.textContent = S.unseen ? String(S.unseen) : '';
+    badge.hidden = !S.unseen;
+    if (lastFocus) { var f = root.querySelector('[data-fid="' + lastFocus + '"]'); if (f && !f.disabled) f.focus({ preventScroll: true }); lastFocus = null; }
+  }
+
+  function section(title, count) {
+    var s = el('section', 'tp-sec');
+    var h = el('h2', null, title);
+    if (count != null) h.appendChild(el('span', 'tp-count', String(count)));
+    s.appendChild(h);
+    return s;
+  }
+  function renderPanel(t) {
+    panelEl.textContent = '';
+    var L = lang();
+    // requests
+    var rs = section(t.reqs, S.reqs.length);
+    if (!S.reqs.length) rs.appendChild(el('p', 'tp-empty', t.reqs_empty));
+    S.reqs.forEach(function (r) {
+      var c = el('article', 'req req--' + r.status);
+      var head = el('p', 'req-title', t.req_n + ' #' + r.n);
+      if (r.time) head.appendChild(el('span', 'req-time', r.time));
+      c.appendChild(head);
+      var dl = el('dl');
+      var causes = E.problemCauses(r.problem, L);
+      var sl = slotById(r.slot);
+      [[t.f_car, r.car], [t.f_prob, E.problemLabels(r.problem, L).join(' · ')], [t.f_cause, causes.length ? causes.join(' · ') : t.no_cause],
+        [t.f_quote, '“' + r.quote + '”'], [t.f_slot, sl ? sl.d[L] + ' · ' + sl.h[L] : '—']].forEach(function (f) {
+        dl.appendChild(el('dt', null, f[0])); dl.appendChild(el('dd', null, f[1]));
+      });
+      c.appendChild(dl);
+      if (r.status === 'new') {
+        var a = el('div', 'req-actions');
+        var ok = el('button', 'btn', t.accept); ok.type = 'button'; ok.setAttribute('data-fid', r.id + '-ok');
+        ok.addEventListener('click', function () { lastFocus = null; decide(r, true); });
+        var no = el('button', 'btn btn--ghost', t.decline); no.type = 'button'; no.setAttribute('data-fid', r.id + '-no');
+        no.addEventListener('click', function () { lastFocus = null; decide(r, false); });
+        a.appendChild(ok); a.appendChild(no); c.appendChild(a);
+      } else {
+        c.appendChild(el('span', 'stamp ' + (r.status === 'accepted' ? 'ok' : 'no'), r.status === 'accepted' ? t.st_accepted : t.st_declined));
+      }
+      rs.appendChild(c);
+    });
+    panelEl.appendChild(rs);
+    // cars
+    var cs = section(t.cars);
+    var ul = el('ul', 'cars');
+    S.shop.forEach(function (car) {
+      var li = el('li');
+      var d = el('div'); d.appendChild(el('b', null, car.label)); d.appendChild(el('small', null, car.plate)); li.appendChild(d);
+      var b = el('button', 'tick-btn'); b.type = 'button';
+      b.setAttribute('aria-pressed', car.ready ? 'true' : 'false');
+      b.setAttribute('aria-label', t.ready_label + ' ' + car.label);
+      b.setAttribute('data-fid', 'car-' + car.id);
+      b.innerHTML = '<span class="box">' + CHECK + '</span>';
+      b.appendChild(el('span', null, t.ready));
+      b.addEventListener('click', function () { lastFocus = 'car-' + car.id; toggleCar(car); });
+      li.appendChild(b); ul.appendChild(li);
+    });
+    cs.appendChild(ul);
+    panelEl.appendChild(cs);
+    // agenda
+    var as = section(t.agenda);
+    var ag = el('ul', 'slots');
+    S.slots.forEach(function (s) {
+      var li = el('li', 'slot-' + s.state);
+      li.appendChild(el('b', null, s.d[L] + ' · ' + s.h[L]));
+      li.appendChild(el('span', null, t[s.state]));
+      ag.appendChild(li);
+    });
+    as.appendChild(ag);
+    panelEl.appendChild(as);
+    // derived
+    var ds = section(t.derived, S.derived.length);
+    if (!S.derived.length) ds.appendChild(el('p', 'tp-empty', t.derived_empty));
+    else {
+      var dl2 = el('ul', 'derived');
+      S.derived.forEach(function (d) { var li = el('li'); li.appendChild(el('span', null, '“' + d.text + '”')); if (d.time) li.appendChild(el('small', null, d.time)); dl2.appendChild(li); });
+      ds.appendChild(dl2);
+    }
+    panelEl.appendChild(ds);
+  }
+
+  // ---------------------------------------------------------------- wiring
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = input.value;
+    if (!v.trim()) { input.focus(); return; }
+    input.value = '';
+    send(v);
+  });
+  tabs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      S.tab = b.getAttribute('data-pane');
+      if (S.tab === 'mech') S.unseen = 0;
+      render();
+    });
+  });
+  var resetBtn = $('#treset');
+  if (resetBtn) resetBtn.addEventListener('click', function () { reset(); render(); input.focus(); });
+
+  render();
+  return { relabel: render };
+}
+
 (function () {
   'use strict';
   var root = document.documentElement;
   var RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var FINE = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   var NAMES = {
-    projects: { es: 'proyectos', en: 'projects' }, about: { es: 'sobre-mi', en: 'about' },
+    projects: { es: 'proyectos', en: 'projects' }, about: { es: 'sobre-mi', en: 'about' }, try: { es: 'probar', en: 'try' },
     'p-taller': { es: 'proyecto-taller', en: 'project-taller' }, 'p-rutina': { es: 'proyecto-rutina', en: 'project-rutina' },
     'p-barber': { es: 'proyecto-barber', en: 'project-barber' }, 'p-udx': { es: 'proyecto-udx', en: 'project-udx' }
   };
   var VIEW_LABEL = {
-    projects: { es: 'Proyectos', en: 'Projects' }, about: { es: 'Sobre mí', en: 'About me' },
+    projects: { es: 'Proyectos', en: 'Projects' }, about: { es: 'Sobre mí', en: 'About me' }, try: { es: 'Probá el asistente', en: 'Try the assistant' },
     'p-taller': { es: 'Asistente para talleres', en: 'Repair-shop assistant' }, 'p-rutina': { es: 'Rutina', en: 'Rutina' },
     'p-barber': { es: 'Proyecto Barber', en: 'Proyecto Barber' }, 'p-udx': { es: 'UDX', en: 'UDX' }
   };
   var ROUTES = {};
   Object.keys(NAMES).forEach(function (v) { ROUTES[NAMES[v].es] = [v, 'es']; ROUTES[NAMES[v].en] = [v, 'en']; });
-  // the old simulated-chat page now lives inside the assistant's project page
-  ROUTES['probar'] = ['p-taller', 'es']; ROUTES['try'] = ['p-taller', 'en'];
   var cur = { view: null, lang: 'es' };
   var modules = [];
 
@@ -2295,7 +2996,7 @@ function initVideo(root, getLang, reduced) {
     document.querySelectorAll('[data-to]').forEach(function (a) {
       var to = a.getAttribute('data-to');
       a.setAttribute('href', '#' + NAMES[to][lang]);
-      var navView = view.indexOf('p-') === 0 ? 'projects' : view;
+      var navView = view.indexOf('p-') === 0 || view === 'try' ? 'projects' : view;
       if (a.closest('.nav')) { if (to === navView) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
     });
     document.querySelectorAll('[data-lang-to]').forEach(function (a) {
@@ -2572,6 +3273,7 @@ function initVideo(root, getLang, reduced) {
   // ------------------------------------------------------------ modules
   route();
   syncTheme();
+  modules.push(initTry($('main-try'), getLang, RM));
   modules.push(initVideo($('video'), getLang, RM));
   var gl = null;
   try { gl = initHeroGL($('hero-gl'), { reduced: RM, hero: $('hero') }); } catch (e) { gl = null; }
