@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#151817" />
+    <title>Bola 8 Bar: carta de prueba</title>
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="description" content="Demostración. Armá un pedido desde tu celular y mirá cómo funciona: no se manda a nadie." />
+    <meta property="og:type" content="website" /><meta property="og:locale" content="es_AR" />
+    <meta property="og:title" content="Bola 8 Bar: carta de prueba" /><meta property="og:description" content="Demostración. Armá un pedido desde tu celular y mirá cómo funciona: no se manda a nadie." />
+    <meta property="og:url" content="https://santiloop.github.io/bola8/" /><meta property="og:image" content="https://santiloop.github.io/bola8/og.jpg" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
+    <link rel="icon" type="image/png" href="img/icono.png" /><link rel="apple-touch-icon" href="img/icono.png" />
+    <link rel="stylesheet" href="carta.css?v=1" />
+    <style>:root { --c: #151817; --cs: #ffffff; --suave: #e8e8e8; --tinta: #151817; }</style>
+</head>
+<body data-ver="carta">
+    <div class="tira" role="note"><span>Prueba: los pedidos no se mandan.</span><button type="button" data-reiniciar hidden>Reiniciar</button></div>
+    <header class="cab">
+        <div class="ancho">
+                <img src="img/bola8-logo.webp" alt="" class="logo" />
+            <h1>Bola 8 Bar</h1>
+                <button type="button" class="puntos" data-hoja="puntos">Sumá puntos</button>
+                <p>Estás en la <strong>mesa 8</strong></p>
+                <nav class="pestanas" aria-label="Secciones">
+                        <a href="./" data-ir="carta" aria-current="page">Carta</a>
+                        <a href="./" data-ir="promos">Promos</a>
+                        <a href="./" data-ir="local">El local</a>
+                </nav>
+        </div>
+    </header>
+
+    <main class="ancho">
+        
+<div data-pedido data-clave="bola8" data-resumen="prueba/resumen" data-confirmar="prueba/pedir" data-listo="./"
+     data-estado="prueba/estado" data-ticket="./" data-ultimo-envio="">
+    <input name="__RequestVerificationToken" type="hidden" value="prueba" />
+    <div id="mi-mesa">
+<div data-situacion="PuedePedir True" data-pagado="">
+    <button type="button" class="timbre" data-hoja="llamar" data-llamado="">
+        <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="32" cy="33" r="25" fill="#0b1f16" opacity=".25"/><circle cx="30" cy="30" r="25" fill="#2a332f"/><circle cx="30" cy="30" r="21" fill="#c5cdca"/><circle cx="30" cy="30" r="14" fill="none" stroke="#fff" stroke-opacity=".55"/><circle cx="30" cy="30" r="5.5" fill="#e9edeb" stroke="#77827f"/><path d="M14 27A17 17 0 0 1 27 13.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+
+        <span>Llamar al mozo</span>
+    </button>
+    <dialog class="hoja media" id="llamar" aria-labelledby="titulo-llamar">
+        <header>
+            <h2 id="titulo-llamar">Llamar al mozo</h2>
+            <button type="button" class="redondo" data-cerrar-hoja aria-label="Cerrar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+</button>
+        </header>
+            <form method="post" action="prueba/llamar" data-llamar data-k="motivos">
+                <input name="__RequestVerificationToken" type="hidden" value="prueba" />
+                <p class="nota">Elegí para qué. Le avisamos con tu número de mesa.</p>
+                <p class="aviso ojo" role="alert" data-fijo hidden></p>
+                <div class="motivos">
+                        <button name="motivo" value="Sugerencia">Quiero una sugerencia</button>
+                        <button name="motivo" value="Promos">Consulta sobre las promos</button>
+                        <button name="motivo" value="AlgoEnLaMesa">Necesito algo en la mesa</button>
+                        <button name="motivo" value="SoloAcercarse">Solo que se acerque</button>
+                </div>
+            </form>
+    </dialog>
+</div>
+</div>
+    
+<div class="de-carta">
+    <a class="hoy" href="./" data-ir="promos">
+        <span><b>Happy hour</b>Promo de hoy, hasta las 22</span>
+            <img class="dib " src="img/cerveza.svg" alt="" />
+
+    </a>
+    <nav class="chips" aria-label="Categorías">
+            <a href="#categoria-0">Para picar</a>
+            <a href="#categoria-1">Pizzas y s&#xE1;ndwiches</a>
+            <a href="#categoria-2">Bebidas</a>
+            <a href="#categoria-3">Kiosco</a>
+            <a href="#categoria-4">Combos</a>
+            <a href="#promos">Promos</a>
+    </nav>
+
+    <section class="categoria" id="categoria-0">
+        <h2>Para picar</h2>
+        <div class="grilla">
+                <article class="plato " data-producto="1" data-precio="6000">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-papas.webp" alt="" />
+</div>
+                    <h3>Papas fritas</h3>
+                    <p>Porci&#xF3;n grande, para compartir.</p>
+                    <div class="pie">
+                        <strong>$ 6.000</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Papas fritas" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Papas fritas"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="2" data-precio="7800">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-papas-cheddar.webp" alt="" />
+</div>
+                    <h3>Papas con cheddar</h3>
+                    <p>Con panceta y verdeo.</p>
+                    <div class="pie">
+                        <strong>$ 7.800</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Papas con cheddar" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Papas con cheddar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="3" data-precio="14500">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-picada.webp" alt="" />
+</div>
+                    <h3>Picada para dos</h3>
+                    <p>Salame, queso, aceitunas y man&#xED;.</p>
+                    <div class="pie">
+                        <strong>$ 14.500</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Picada para dos" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Picada para dos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="4" data-precio="1500">
+                    <div class="foto">    <img class="dib " src="img/empanada.svg" alt="" />
+</div>
+                    <h3>Empanada</h3>
+                    <p>De carne, al horno.</p>
+                    <div class="pie">
+                        <strong>$ 1.500</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Empanada" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Empanada"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+        </div>
+    </section>
+    <section class="categoria" id="categoria-1">
+        <h2>Pizzas y s&#xE1;ndwiches</h2>
+        <div class="grilla">
+                <article class="plato " data-producto="5" data-precio="11000">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-pizza.webp" alt="" />
+</div>
+                    <h3>Pizza muzzarella</h3>
+                    <p>Grande, de 8 porciones.</p>
+                    <div class="pie">
+                        <strong>$ 11.000</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Pizza muzzarella" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Pizza muzzarella"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="6" data-precio="13000">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-pizza-especial.webp" alt="" />
+</div>
+                    <h3>Pizza especial</h3>
+                    <p>Con jam&#xF3;n y morrones.</p>
+                    <div class="pie">
+                        <strong>$ 13.000</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Pizza especial" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Pizza especial"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="7" data-precio="8900">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-hamburguesa.webp" alt="" />
+</div>
+                    <h3>Hamburguesa completa</h3>
+                    <p>Con queso, lechuga y papas.</p>
+                    <div class="pie">
+                        <strong>$ 8.900</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Hamburguesa completa" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Hamburguesa completa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="8" data-precio="5200">
+                    <div class="foto">    <img class="dib " src="img/tostado.svg" alt="" />
+</div>
+                    <h3>Tostado de jam&#xF3;n y queso</h3>
+                    <p>En pan de miga.</p>
+                    <div class="pie">
+                        <strong>$ 5.200</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Tostado de jam&#xF3;n y queso" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Tostado de jam&#xF3;n y queso"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="9" data-precio="8500">
+                    <div class="foto">    <img class="dib " src="img/sandwich.svg" alt="" />
+</div>
+                    <h3>S&#xE1;ndwich de milanesa</h3>
+                    <p>Con lechuga, tomate y mayonesa.</p>
+                    <div class="pie">
+                        <strong>$ 8.500</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de S&#xE1;ndwich de milanesa" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar S&#xE1;ndwich de milanesa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+        </div>
+    </section>
+    <section class="categoria" id="categoria-2">
+        <h2>Bebidas</h2>
+        <div class="grilla">
+                <article class="plato " data-producto="10" data-precio="4000">
+                    <div class="foto">    <img class="dib " src="img/cerveza.svg" alt="" />
+</div>
+                    <h3>Cerveza tirada</h3>
+                    <p>Pinta de rubia, bien fr&#xED;a.</p>
+                    <div class="pie">
+                        <strong>$ 4.000</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Cerveza tirada" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Cerveza tirada"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="11" data-precio="5500">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-fernet.webp" alt="" />
+</div>
+                    <h3>Fernet con cola</h3>
+                    <p>En vaso grande, con hielo.</p>
+                    <div class="pie">
+                        <strong>$ 5.500</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Fernet con cola" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Fernet con cola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="12" data-precio="6500">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-gin.webp" alt="" />
+</div>
+                    <h3>Gin tonic</h3>
+                    <p>Con lima y enebro.</p>
+                    <div class="pie">
+                        <strong>$ 6.500</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Gin tonic" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Gin tonic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="13" data-precio="2000">
+                    <div class="foto">    <img class="dib " src="img/gaseosa.svg" alt="" />
+</div>
+                    <h3>Gaseosa</h3>
+                    <p>Lata, com&#xFA;n o sin az&#xFA;car.</p>
+                    <div class="pie">
+                        <strong>$ 2.000</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Gaseosa" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Gaseosa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="14" data-precio="1500">
+                    <div class="foto">    <img class="dib " src="img/agua.svg" alt="" />
+</div>
+                    <h3>Agua mineral</h3>
+                    <p>Botella de 500 ml, con o sin gas.</p>
+                    <div class="pie">
+                        <strong>$ 1.500</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Agua mineral" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Agua mineral"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="15" data-precio="1900">
+                    <div class="foto">    <img class="dib " src="img/jarrito.svg" alt="" />
+</div>
+                    <h3>Caf&#xE9;</h3>
+                    <p>En jarrito.</p>
+                    <div class="pie">
+                        <strong>$ 1.900</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Caf&#xE9;" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Caf&#xE9;"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+        </div>
+    </section>
+    <section class="categoria" id="categoria-3">
+        <h2>Kiosco</h2>
+        <div class="grilla">
+                <article class="plato " data-producto="16" data-precio="1600">
+                    <div class="foto">    <img class="dib " src="img/alfajor.svg" alt="" />
+</div>
+                    <h3>Alfajor de chocolate</h3>
+                    <p>Triple, con dulce de leche.</p>
+                    <div class="pie">
+                        <strong>$ 1.600</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Alfajor de chocolate" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Alfajor de chocolate"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="17" data-precio="2200">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-bolsa.webp" alt="" />
+</div>
+                    <h3>Papas en bolsa</h3>
+                    <p>Cl&#xE1;sicas, para el camino.</p>
+                    <div class="pie">
+                        <strong>$ 2.200</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Papas en bolsa" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Papas en bolsa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="18" data-precio="2500">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-choco.webp" alt="" />
+</div>
+                    <h3>Barra de chocolate</h3>
+                    <p>Con man&#xED;.</p>
+                    <div class="pie">
+                        <strong>$ 2.500</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Barra de chocolate" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Barra de chocolate"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato agotado" data-producto="19" data-precio="1800">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-gomitas.webp" alt="" />
+</div>
+                    <h3>Gomitas</h3>
+                    <p>Bolsita surtida.</p>
+                    <div class="pie">
+                        <strong>$ 1.800</strong>
+                            <span class="falta">Agotado</span>
+                    </div>
+                </article>
+                <article class="plato " data-producto="20" data-precio="900">
+                    <div class="foto">    <img class="dib redonda" src="img/bola8-chicles.webp" alt="" />
+</div>
+                    <h3>Chicles</h3>
+                    <p>De menta.</p>
+                    <div class="pie">
+                        <strong>$ 900</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Chicles" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Chicles"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+                <article class="plato " data-producto="21" data-precio="1700">
+                    <div class="foto">    <img class="dib " src="img/cookie.svg" alt="" />
+</div>
+                    <h3>Galletitas</h3>
+                    <p>Con chips de chocolate.</p>
+                    <div class="pie">
+                        <strong>$ 1.700</strong>
+                            <div class="pasos">
+                                <button type="button" data-restar aria-label="Uno menos de Galletitas" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                                <span data-cuantos hidden>0</span>
+                                <button type="button" class="principal" data-sumar aria-label="Agregar Galletitas"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+                            </div>
+                    </div>
+                </article>
+        </div>
+    </section>
+    <section class="categoria" id="categoria-4">
+        <h2>Combos</h2>
+        <div class="grilla">
+                    
+<article class="combo " data-producto="22" data-precio="17500">
+    <details>
+        <summary>
+            <div class="foto">    <img class="dib redonda" src="img/bola8-combo-pizza.webp" alt="" />
+</div>
+            <div class="texto">
+                <h3>Pizza y dos cervezas</h3>
+                <p>Una muzzarella grande y dos pintas.</p>
+                <strong>$ 17.500</strong>
+                    <span class="en-pedido" hidden><span data-cuantos>0</span> en tu pedido</span>
+                <span class="ver">Ver qué incluye</span>
+            </div>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+
+        </summary>
+        
+<div class="adentro">
+        <h4>Incluye siempre</h4>
+        <ul class="incluye">
+                <li data-grupo>
+                        <img class="dib " src="img/plato.svg" alt="" />
+
+                    <span>Pizza muzzarella</span>
+                        <input type="hidden" value="1" data-opcion />
+                </li>
+                <li data-grupo>
+                        <img class="dib " src="img/cerveza.svg" alt="" />
+
+                    <span>2 &#xD7; Cerveza tirada</span>
+                        <input type="hidden" value="2" data-opcion />
+                </li>
+        </ul>
+        <p class="falta" role="alert" data-falta hidden>Te falta elegir una opción.</p>
+        <button type="button" class="boton" data-agregar>Agregar al pedido</button>
+</div>
+
+    </details>
+</article>
+
+                    
+<article class="combo " data-producto="23" data-precio="10500">
+    <details>
+        <summary>
+            <div class="foto">    <img class="dib redonda" src="img/bola8-combo-burger.webp" alt="" />
+</div>
+            <div class="texto">
+                <h3>Hamburguesa con bebida</h3>
+                <p>Con papas y la bebida que quieras.</p>
+                <strong>$ 10.500</strong>
+                    <span class="en-pedido" hidden><span data-cuantos>0</span> en tu pedido</span>
+                <span class="ver">Ver qué incluye</span>
+            </div>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+
+        </summary>
+        
+<div class="adentro">
+        <h4>Incluye siempre</h4>
+        <ul class="incluye">
+                <li data-grupo>
+                        <img class="dib " src="img/plato.svg" alt="" />
+
+                    <span>Hamburguesa completa</span>
+                        <input type="hidden" value="3" data-opcion />
+                </li>
+        </ul>
+        <fieldset data-grupo>
+            <legend>Elegí una &#xB7; Para tomar</legend>
+            <div class="opciones">
+                    <label class="opcion">
+                            <input type="radio" name="carta-4" value="4" data-opcion />
+                        <span class="">
+                                <img class="dib " src="img/gaseosa.svg" alt="" />
+
+                            <span>Gaseosa</span>
+                        </span>
+                    </label>
+                    <label class="opcion">
+                            <input type="radio" name="carta-4" value="5" data-opcion />
+                        <span class="">
+                                <img class="dib " src="img/agua.svg" alt="" />
+
+                            <span>Agua mineral</span>
+                        </span>
+                    </label>
+                    <label class="opcion">
+                            <input type="radio" name="carta-4" value="6" data-opcion />
+                        <span class="">
+                                <img class="dib " src="img/cerveza.svg" alt="" />
+
+                            <span>Cerveza tirada</span>
+                        </span>
+                    </label>
+            </div>
+        </fieldset>
+        <p class="falta" role="alert" data-falta hidden>Te falta elegir una opción.</p>
+        <button type="button" class="boton" data-agregar>Agregar al pedido</button>
+</div>
+
+    </details>
+</article>
+
+                    
+<article class="combo " data-producto="24" data-precio="6600">
+    <details>
+        <summary>
+            <div class="foto">    <span class="dib bandeja">
+            <img src="img/tostado.svg" alt="" />
+            <img src="img/gaseosa.svg" alt="" />
+    </span>
+</div>
+            <div class="texto">
+                <h3>Tostado con bebida</h3>
+                <p>Para el mediod&#xED;a.</p>
+                <strong>$ 6.600</strong>
+                    <span class="en-pedido" hidden><span data-cuantos>0</span> en tu pedido</span>
+                <span class="ver">Ver qué incluye</span>
+            </div>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+
+        </summary>
+        
+<div class="adentro">
+        <h4>Incluye siempre</h4>
+        <ul class="incluye">
+                <li data-grupo>
+                        <img class="dib " src="img/tostado.svg" alt="" />
+
+                    <span>Tostado de jam&#xF3;n y queso</span>
+                        <input type="hidden" value="7" data-opcion />
+                </li>
+        </ul>
+        <fieldset data-grupo>
+            <legend>Elegí una &#xB7; Para tomar</legend>
+            <div class="opciones">
+                    <label class="opcion">
+                            <input type="radio" name="carta-6" value="8" data-opcion />
+                        <span class="">
+                                <img class="dib " src="img/gaseosa.svg" alt="" />
+
+                            <span>Gaseosa</span>
+                        </span>
+                    </label>
+                    <label class="opcion">
+                            <input type="radio" name="carta-6" value="9" data-opcion />
+                        <span class="">
+                                <img class="dib " src="img/agua.svg" alt="" />
+
+                            <span>Agua mineral</span>
+                        </span>
+                    </label>
+                    <label class="opcion">
+                            <input type="radio" name="carta-6" value="10" data-opcion />
+                        <span class="">
+                                <img class="dib " src="img/jarrito.svg" alt="" />
+
+                            <span>Caf&#xE9;</span>
+                        </span>
+                    </label>
+            </div>
+        </fieldset>
+        <p class="falta" role="alert" data-falta hidden>Te falta elegir una opción.</p>
+        <button type="button" class="boton" data-agregar>Agregar al pedido</button>
+</div>
+
+    </details>
+</article>
+
+                    
+<article class="combo " data-producto="25" data-precio="3200">
+    <details>
+        <summary>
+            <div class="foto">    <span class="dib bandeja">
+            <img src="img/gaseosa.svg" alt="" />
+            <img src="img/alfajor.svg" alt="" />
+    </span>
+</div>
+            <div class="texto">
+                <h3>Combo kiosco</h3>
+                <p>Algo fresco y algo dulce.</p>
+                <strong>$ 3.200</strong>
+                    <span class="en-pedido" hidden><span data-cuantos>0</span> en tu pedido</span>
+                <span class="ver">Ver qué incluye</span>
+            </div>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+
+        </summary>
+        
+<div class="adentro">
+        <fieldset data-grupo>
+            <legend>Elegí una &#xB7; Para tomar</legend>
+            <div class="opciones">
+                    <label class="opcion">
+                            <input type="radio" name="carta-7" value="11" data-opcion />
+                        <span class="">
+                                <img class="dib " src="img/gaseosa.svg" alt="" />
+
+                            <span>Gaseosa</span>
+                        </span>
+                    </label>
+                    <label class="opcion">
+                            <input type="radio" name="carta-7" value="12" data-opcion />
+                        <span class="">
+                                <img class="dib " src="img/agua.svg" alt="" />
+
+                            <span>Agua mineral</span>
+                        </span>
+                    </label>
+            </div>
+        </fieldset>
+        <fieldset data-grupo>
+            <legend>Elegí una &#xB7; Algo dulce</legend>
+            <div class="opciones">
+                    <label class="opcion">
+                            <input type="radio" name="carta-8" value="13" data-opcion />
+                        <span class="">
+                                <img class="dib " src="img/alfajor.svg" alt="" />
+
+                            <span>Alfajor de chocolate</span>
+                        </span>
+                    </label>
+                    <label class="opcion">
+                            <input type="radio" name="carta-8" value="14" data-opcion />
+                        <span class="">
+                                <img class="dib " src="img/cookie.svg" alt="" />
+
+                            <span>Galletitas</span>
+                        </span>
+                    </label>
+            </div>
+        </fieldset>
+        <p class="falta" role="alert" data-falta hidden>Te falta elegir una opción.</p>
+        <button type="button" class="boton" data-agregar>Agregar al pedido</button>
+</div>
+
+    </details>
+</article>
+
+        </div>
+    </section>
+</div>
+
+<section class="promos" id="promos">
+        <h2>Promos para pedir ahora</h2>
+            
+<article class="promo  " data-producto="10" data-promo="1" data-precio="3000">
+    <div class="foto">    <img class="dib " src="img/cerveza.svg" alt="" />
+</div>
+    <div class="texto">
+        <h3>Happy hour</h3>
+        <p class="que">Cerveza tirada</p>
+            <p>La pinta, m&#xE1;s barata.</p>
+        <p class="precio">
+            <strong>$ 3.000</strong>
+            <s><span class="oculto">Precio normal: </span>$ 4.000</s>
+        </p>
+        <p class="cuando"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM12 7.5V12l3 2" /></svg>
+Todos los d&#xED;as, de 18 a 22</p>
+            <div class="pasos">
+                <button type="button" data-restar aria-label="Uno menos de Happy hour" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                <span data-cuantos hidden>0</span>
+                <button type="button" class="principal" data-sumar aria-label="Agregar Happy hour"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+            </div>
+    </div>
+</article>
+
+            
+<article class="promo  " data-producto="5" data-promo="2" data-precio="9000">
+    <div class="foto">    <img class="dib redonda" src="img/bola8-pizza.webp" alt="" />
+</div>
+    <div class="texto">
+        <h3>Mi&#xE9;rcoles de muzza</h3>
+        <p class="que">Pizza muzzarella</p>
+            <p>La grande, todo el d&#xED;a.</p>
+        <p class="precio">
+            <strong>$ 9.000</strong>
+            <s><span class="oculto">Precio normal: </span>$ 11.000</s>
+        </p>
+        <p class="cuando"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM12 7.5V12l3 2" /></svg>
+Mi&#xE9;rcoles, todo el d&#xED;a</p>
+            <div class="pasos">
+                <button type="button" data-restar aria-label="Uno menos de Mi&#xE9;rcoles de muzza" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+</button>
+                <span data-cuantos hidden>0</span>
+                <button type="button" class="principal" data-sumar aria-label="Agregar Mi&#xE9;rcoles de muzza"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+</button>
+            </div>
+    </div>
+</article>
+
+        <h2>Promos en otro horario</h2>
+            
+<article class="promo luego " data-producto="3" data-promo="3" data-precio="12000">
+    <div class="foto">    <img class="dib redonda" src="img/bola8-picada.webp" alt="" />
+</div>
+    <div class="texto">
+        <h3>Picada del finde</h3>
+        <p class="que">Picada para dos</p>
+            <p>Para arrancar la noche.</p>
+        <p class="precio">
+            <strong>$ 12.000</strong>
+            <s><span class="oculto">Precio normal: </span>$ 14.500</s>
+        </p>
+        <p class="cuando"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM12 7.5V12l3 2" /></svg>
+Viernes y s&#xE1;bado, de 20 a 1</p>
+            <p class="ahora-no">Ahora no está disponible. Vuelve el viernes a las 20.</p>
+    </div>
+</article>
+
+</section>
+
+    
+<div class="el-local">
+    <svg class="fachada" viewBox="0 0 360 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f8fc4"/><stop offset="1" stop-color="#f7c79a"/></linearGradient><linearGradient id="luz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#f3b14e"/></linearGradient></defs>
+  <rect width="360" height="190" fill="url(#cielo)"/><path d="M0 70h60V40h44v30h30V190H0z" fill="#7f86a3"/><path d="M288 60h72v130h-72z" fill="#8b87a0"/>
+  <rect x="62" y="28" width="236" height="140" fill="#f3efe6"/><rect x="62" y="28" width="236" height="9" fill="#d9d2c2"/><rect x="62" y="150" width="236" height="18" fill="var(--tinta)"/>
+  <rect x="80" y="82" width="112" height="68" fill="url(#luz)"/><path d="M80 82h112v68H80zM117 82v68M155 82v68M80 104h112" fill="none" stroke="#3a2c20" stroke-width="3.5"/>
+  <rect x="216" y="80" width="52" height="88" fill="#3a2c20"/><rect x="221" y="86" width="42" height="56" fill="url(#luz)"/><circle cx="260" cy="126" r="2.5" fill="#f5d06b"/>
+  <path d="M70 58h222l10 26H60z" fill="var(--c)"/><path d="M70 58h18.5l-3.0 26h-19.5z" fill="#fff" opacity=".9"/><path d="M107 58h18.5l-1.4 26h-19.5z" fill="#fff" opacity=".9"/><path d="M144 58h18.5l0.2 26h-19.5z" fill="#fff" opacity=".9"/><path d="M181 58h18.5l1.8 26h-19.5z" fill="#fff" opacity=".9"/><path d="M218 58h18.5l3.4 26h-19.5z" fill="#fff" opacity=".9"/><path d="M255 58h18.5l5.0 26h-19.5z" fill="#fff" opacity=".9"/><path d="M60.0 84a10.1 9 0 0 0 20.2 0z" fill="#fff"/><path d="M80.2 84a10.1 9 0 0 0 20.2 0z" fill="var(--c)"/><path d="M100.4 84a10.1 9 0 0 0 20.2 0z" fill="#fff"/><path d="M120.6 84a10.1 9 0 0 0 20.2 0z" fill="var(--c)"/><path d="M140.8 84a10.1 9 0 0 0 20.2 0z" fill="#fff"/><path d="M161.0 84a10.1 9 0 0 0 20.2 0z" fill="var(--c)"/><path d="M181.2 84a10.1 9 0 0 0 20.2 0z" fill="#fff"/><path d="M201.4 84a10.1 9 0 0 0 20.2 0z" fill="var(--c)"/><path d="M221.6 84a10.1 9 0 0 0 20.2 0z" fill="#fff"/><path d="M241.8 84a10.1 9 0 0 0 20.2 0z" fill="var(--c)"/><path d="M262.0 84a10.1 9 0 0 0 20.2 0z" fill="#fff"/><path d="M282.2 84a10.1 9 0 0 0 20.2 0z" fill="var(--c)"/>
+  <rect y="168" width="360" height="22" fill="#5b5f6b"/><path d="M0 168h360" stroke="#c3c5cc" stroke-width="3"/>
+  <g><ellipse cx="112" cy="176" rx="26" ry="4" fill="#000" opacity=".25"/><rect x="90" y="142" width="44" height="4.5" rx="2" fill="#fff"/><path d="M112 146v28M103 175h18" stroke="#2b2f36" stroke-width="3"/><path d="M78 150v24M78 160h14v14M146 150v24M146 160h-14v14" stroke="var(--c)" stroke-width="3.5" fill="none"/><path d="M106 134h11v8h-11z" fill="#fff"/></g>
+  <g><rect x="308" y="140" width="24" height="28" rx="3" fill="#b3623a"/><path d="M320 142c-22-6-18-34-2-44 18 8 24 38 2 44z" fill="#2f6b3c"/><path d="M320 142c-6-14-6-28-2-40" stroke="#1d4a28" stroke-width="2" fill="none"/></g></svg>
+
+
+    <section>
+        <h2>Bola 8 Bar</h2>
+            <p class="texto-libre">Bar y kiosco en el mismo lugar. Tambi&#xE9;n hay mesa de pool y metegol.</p>
+        <ul class="datos">
+                <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.1 5.5.8-4 3.9.9 5.5L12 16.7l-4.9 2.6.9-5.5-4-3.9 5.5-.8z" /></svg>
+<button type="button" data-hoja="resenas">Dejá tu reseña</button></li>
+        </ul>
+    </section>
+
+        <section>
+            <h2>Te recomendamos</h2>
+            <p class="texto-libre">Una muzzarella con dos cervezas.&#xA;Las papas con cheddar, para compartir.&#xA;Un alfajor del kiosco para el camino.</p>
+        </section>
+    <div class="paneles"><h2>¿Y del otro lado?</h2><p>Mirá qué ven el empleado y el dueño, con videos.</p><a class="boton grande" href="presentacion/">Ver los paneles</a></div>
+    <p class="quien">Demostración hecha por Santiago Martínez para Bola 8 Bar.<br>El logo, los productos y los precios son de ejemplo.<br><a href="https://wa.me/5493512439312?text=Hola%20Santiago%2C%20vi%20la%20demo%20de%20Bola%208%20Bar">WhatsApp 351-243-9312</a></p>
+</div>
+
+        
+<div class="barra" data-barra data-maximo="20" hidden>
+    <div class="pila" data-pila></div>
+    <div class="barra-texto">
+        <strong data-total aria-live="polite"></strong>
+        <span data-unidades></span>
+    </div>
+    <button type="button" class="pedir" data-abrir>Pedir ya</button>
+</div>
+
+<dialog class="hoja sube" data-dialogo aria-labelledby="titulo-pedido">
+    <header>
+        <button type="button" class="redondo" data-cerrar aria-label="Volver a la carta"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+</button>
+        <h2 id="titulo-pedido">Tu pedido</h2>
+    </header>
+    <div class="cuerpo" data-contenido></div>
+    <footer>
+        <p class="aviso ojo" role="alert" data-error hidden></p>
+        <button type="button" class="boton grande" data-enviar>Confirmar pedido</button>
+        <p class="nota">Es una prueba: no le llega a nadie.</p>
+    </footer>
+</dialog>
+
+<dialog class="hoja media" id="puntos" aria-labelledby="titulo-puntos"><header><h2 id="titulo-puntos">Sumá puntos</h2><button type="button" class="redondo" data-cerrar-hoja aria-label="Cerrar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button></header>
+    <p>Tus clientes se anotan con su nombre y su teléfono. Suman puntos con cada compra y los cambian por premios:</p>
+    <ul class="premios-lista"><li><img class="dib " src="img/alfajor.svg" alt="" /><span>Alfajor de chocolate gratis</span><b>1.000 puntos</b></li><li><img class="dib " src="img/cerveza.svg" alt="" /><span>Cerveza tirada gratis</span><b>2.000 puntos</b></li><li><img class="dib redonda" src="img/bola8-pizza.webp" alt="" /><span>50 % en Pizza muzzarella</span><b>4.500 puntos</b></li></ul>
+    <p class="nota">Los premios los elegís vos. En esta prueba no se cargan datos.</p></dialog>
+<dialog class="hoja media" id="resenas" aria-labelledby="titulo-resenas"><header><h2 id="titulo-resenas">Dejá tu reseña</h2><button type="button" class="redondo" data-cerrar-hoja aria-label="Cerrar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button></header>
+    <p>Acá va el enlace a las reseñas de tu bar en Google. En esta prueba no abre nada.</p><p class="nota"></p></dialog>
+</div>
+
+
+    </main>
+    
+    <script src="prueba.js?v=1"></script>
+    <script src="cliente.js?v=1"></script>
+    <script src="pedido.js?v=1"></script>
+
+</body>
+</html>
